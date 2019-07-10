@@ -11,7 +11,8 @@ potem szczegóły implementacji, konkrety itp...
 Polecam używać edytora tekstu do pisania migawek, możecie go ustawić następująco jak rzecze dokumentacja gita:
 
 “Najprostszy sposób zatwierdzenia zmian to wpisanie git commit:
-$ git commit
+
+`$ git commi`
 
 Zostanie uruchomiony wybrany przez ciebie edytor tekstu. (Wybiera się go za pośrednictwem zmiennej środowiskową $EDITOR — zazwyczaj jest to vim lub emacs, możesz jednak wybrać własną aplikację używając polecenia git config --global core.editor, które poznałeś w Rozdziale 1.).
 Edytor zostanie otwarty z następującym tekstem (poniższy przykład pokazuje ekran Vima):
