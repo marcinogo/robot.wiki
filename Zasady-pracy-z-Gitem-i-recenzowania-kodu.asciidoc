@@ -35,13 +35,13 @@ Edytor zostanie otwarty z następującym tekstem (poniższy przykład pokazuje e
 
 Jak widzisz, domyślny opis zmian zawiera aktualny wynik polecenia git status w postaci komentarza oraz jedną pustą linię na samej górze. Możesz usunąć komentarze i wpisać własny opis, lub pozostawić je, co pomoże zapamiętać zakres zatwierdzonych zmian. (Aby uzyskać jeszcze precyzyjniejsze przypomnienie, możesz przekazać do git commit parametr -v. Jeśli to zrobisz, do komentarza trafią również poszczególne zmodyfikowane wiersze, pokazując, co dokładnie zrobiłeś.). Po opuszczeniu edytora, Git stworzy nową migawkę opatrzoną twoim opisem zmian (uprzednio usuwając z niego komentarze i podsumowanie zmian).”
 
-===== Pełna dokumentacja gita:
+==== Pełna dokumentacja gita:
 
 https://git-scm.com/book/pl/v1/Podstawy-Gita-Rejestrowanie-zmian-w-repozytorium
 
 Trzymajcie się tych zasad bo będzie zadyma w tyle osób przy jednym projekcie.
 
-===== Przykład dobrej migawki:
+==== Przykład dobrej migawki:
 
 `git commit -m "Sprint#4, Task#7, add javadocs and tests for BoardUpdater class
 
@@ -100,7 +100,7 @@ https://smartbear.com/learn/code-review/best-practices-for-peer-code-review/
 
 W lokalnym repozytorium odpalamy komendę:
 
-mvn clean verify site
+`mvn clean verify site`
 
 Po budowie projektu sprawdzamy raporty znajdujące się w folderze target/site. Polecam odpalić je w przeglądarce.
 Jeśli projekt ma kilka modułów to dla każdego modułu będą niezależne raporty!
@@ -109,6 +109,6 @@ Jeśli projekt ma kilka modułów to dla każdego modułu będą niezależne rap
 
 Po zrobieniu zadania bierzemy się za recenzowanie innego. Pamiętajcie, każde zadanie musi być zatwierdzone przez co najmniej 2 recenzentów. Śmiało można też prosić wybrane osoby o recenzje, jeśli mają na to czas. Zadanie, które przejdzie recenzje powinno znaleźć się w kolumnie “do scalenia” na tablicy zadań. Potem jest scalane do deva. Jeśli dev zostanie scalony z masterem to zadania lądują w kolumnie “wypchnięte i święte” i można je uznać za zamknięte.
 
-Link do arkusza z listą rzeczy do sprawdzenia przy recenzji
+==== Link do arkusza z listą rzeczy do sprawdzenia przy recenzji
 
 https://docs.google.com/spreadsheets/d/1uuoCgoIVSwmyKQQ84DVPTRfGesfdLNsqI9mUijzng1Y/edit?usp=sharing
