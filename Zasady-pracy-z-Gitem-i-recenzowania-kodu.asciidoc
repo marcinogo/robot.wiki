@@ -97,7 +97,7 @@ Czy pokrycie jest odpowiednie
 
 Czy testy są dobrze nazwane
 
-Czy pisane w konwencji AAA
+Czy pisane w konwencji AAA/GWT
 
 Czy wybrane testy posiadają Data Provider’y
 
