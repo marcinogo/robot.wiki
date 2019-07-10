@@ -70,16 +70,27 @@ image::https://i.imgur.com/RsKoS0X.jpg[Struktura Git]
 === Lista kroków przy recenzowaniu kodu
 
 Poprawne budowanie, jeśli projekt nie buduje się na Jenkinsie nawet nie sprawdzamy projektu
+
 Czy projekt buduje się bez błędów i ostrzeżeń
+
 Raporty Checkstyle, Sonara, Spotbugs, Jacoco itd. - czy błędy i ostrzeżenia wygenerowane w raporcie można na pewno zignorować
+
 Czy jest dokumentacja do publicznych API
+
 Czy dokumentacja jest napisana odpowiednio 
+
 Czy szczegółowo tłumaczy funkcjonalność i działanie klas i metod.
+
 Czy dokumentacja zawiera odpowiednie tagi i linki (@link, @author itp.)
+
 Sprawdzamy czystość kodu - wg zasad z Clean Code wujka, czyli: 
+
 modyfikatory dostępu
+
 martwy kod
+
 literówki, poprawny angielski
+
 wszelkie code smells https://blog.codinghorror.com/code-smells/[code smells]
 Poprawność testów
 Czy pokrycie jest odpowiednie
