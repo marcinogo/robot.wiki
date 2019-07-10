@@ -35,9 +35,7 @@ Edytor zostanie otwarty z następującym tekstem (poniższy przykład pokazuje e
 
 Jak widzisz, domyślny opis zmian zawiera aktualny wynik polecenia git status w postaci komentarza oraz jedną pustą linię na samej górze. Możesz usunąć komentarze i wpisać własny opis, lub pozostawić je, co pomoże zapamiętać zakres zatwierdzonych zmian. (Aby uzyskać jeszcze precyzyjniejsze przypomnienie, możesz przekazać do git commit parametr -v. Jeśli to zrobisz, do komentarza trafią również poszczególne zmodyfikowane wiersze, pokazując, co dokładnie zrobiłeś.). Po opuszczeniu edytora, Git stworzy nową migawkę opatrzoną twoim opisem zmian (uprzednio usuwając z niego komentarze i podsumowanie zmian).”
 
-==== Pełna dokumentacja gita:
-
-https://git-scm.com/book/pl/v1/Podstawy-Gita-Rejestrowanie-zmian-w-repozytorium[dokumentacja Git]
+https://git-scm.com/book/pl/v1/Podstawy-Gita-Rejestrowanie-zmian-w-repozytorium[=== Pełna dokumentacja Gita]
 
 ==== Przykład dobrej migawki:
 
@@ -91,7 +89,7 @@ martwy kod
 
 literówki, poprawny angielski
 
-wszelkie code smells https://blog.codinghorror.com/code-smells/[code smells]
+wszelkie https://blog.codinghorror.com/code-smells/[code smells]
 
 Poprawność testów
 
