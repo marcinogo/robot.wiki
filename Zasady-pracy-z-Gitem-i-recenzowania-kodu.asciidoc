@@ -39,14 +39,17 @@ https://git-scm.com/book/pl/v1/Podstawy-Gita-Rejestrowanie-zmian-w-repozytorium[
 
 ==== Przykład dobrej migawki:
 
-`git commit -m "Sprint#4, Task#7, add javadocs and tests for BoardUpdater class
+[source,bash]
+----
+git commit -m "Sprint#4, Task#7, add javadocs and tests for BoardUpdater class
 
 - add javadoc for BoardUpdater class with links
 - do general cleanup of a class
 - remove unused variables, methods and imports
 - add BoardUpdater test class
 - add test_updateBoard happy path
-- add some todos and mark issues"`
+- add some todos and mark issues"
+----
 
 Po wypchnięciu migawki link do niej ląduje w komentarzu pod wybranym zadaniem na tablicy, wraz z wszelkimi ważnymi informacjami jej dotyczącymi!
 
