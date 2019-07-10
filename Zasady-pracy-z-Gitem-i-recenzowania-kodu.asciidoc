@@ -80,7 +80,7 @@ Sprawdzamy czystość kodu - wg zasad z Clean Code wujka, czyli:
 modyfikatory dostępu
 martwy kod
 literówki, poprawny angielski
-wszelkie code smells (https://blog.codinghorror.com/code-smells/)
+wszelkie code smells https://blog.codinghorror.com/code-smells/[code smells]
 Poprawność testów
 Czy pokrycie jest odpowiednie
 Czy testy są dobrze nazwane
