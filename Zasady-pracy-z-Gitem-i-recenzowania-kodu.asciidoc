@@ -92,12 +92,19 @@ martwy kod
 literówki, poprawny angielski
 
 wszelkie code smells https://blog.codinghorror.com/code-smells/[code smells]
+
 Poprawność testów
+
 Czy pokrycie jest odpowiednie
+
 Czy testy są dobrze nazwane
+
 Czy pisane w konwencji AAA
+
 Czy wybrane testy posiadają Data Provider’y
+
 Czy rzeczywiście sprawdzają to co powinny
+
 Czy testują wszystkie przypadki nie tylko szczęśliwą ścieżkę
 
 
