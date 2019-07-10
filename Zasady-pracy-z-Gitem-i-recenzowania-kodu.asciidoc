@@ -52,7 +52,9 @@ https://git-scm.com/book/pl/v1/Podstawy-Gita-Rejestrowanie-zmian-w-repozytorium[
 
 Po wypchnięciu migawki link do niej ląduje w komentarzu pod wybranym zadaniem na tablicy, wraz z wszelkimi ważnymi informacjami jej dotyczącymi!
 
-Migawka, która jest tytułem podczas Pull Request’a ma mieć nazwę “Closes: #numer_zadania”, żeby zadanie na Githubie od razu zostało zamknięte. https://help.github.com/en/articles/closing-issues-using-keywords
+Migawka, która jest tytułem podczas Pull Request’a ma mieć nazwę “Closes: #numer_zadania”, żeby zadanie na Githubie od razu zostało zamknięte. 
+
+https://help.github.com/en/articles/closing-issues-using-keywords[GitHub closing issues using keywords]
 
 === Nazewnictwo gałęzi
 
