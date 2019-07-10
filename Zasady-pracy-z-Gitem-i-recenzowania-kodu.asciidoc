@@ -63,7 +63,8 @@ Przed “pull request’em” scalamy lokalnego aktualnego deva do swojej gałę
 
 === Struktura repozytorium
 
-image : :https://imgur.com/a/9FZDI5N[Struktura Git]
+image::https://i.imgur.com/5Q4V0aN.jpg[Struktura Git]
+image::https://asciidoctor.org/images/octocat.jpg[GitHub mascot]
 
 === Lista kroków przy recenzowaniu kodu
 
