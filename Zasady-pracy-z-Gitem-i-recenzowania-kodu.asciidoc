@@ -63,8 +63,7 @@ Przed “pull request’em” scalamy lokalnego aktualnego deva do swojej gałę
 
 === Struktura repozytorium
 
-image::https://i.imgur.com/5Q4V0aN.jpg[Struktura Git]
-
+image::https://i.imgur.com/RsKoS0X.jpg[Struktura Git]
 
 === Lista kroków przy recenzowaniu kodu
 
@@ -89,7 +88,7 @@ Czy rzeczywiście sprawdzają to co powinny
 Czy testują wszystkie przypadki nie tylko szczęśliwą ścieżkę
 
 
-Robiąc recenzje należy szczegółowo opisać rzeczy do poprawy, oraz gdy recenzja odrzuca “pull request” podać wszelkie powody dlaczego, tak aby z napisanych komentarzy można było jednoznacznie określić lub wiedzieć co należy poprawić.
+Robiąc recenzje należy szczegółowo opisać rzeczy do poprawy, oraz gdy recenzja odrzuca “pull request” podać wszelkie powody dlaczego, tak aby z napisanych komentarzy można było jednoznacznie określić co należy poprawić.
 
 Recenzja kodu to nie 30 min tylko parę godzin, róbcie je dokładnie i szczegółowo. Fajny artykuł dotyczący dobrych praktyk podczas recenzowania kodu:
 
