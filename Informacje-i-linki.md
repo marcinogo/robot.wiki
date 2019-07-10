@@ -6,7 +6,7 @@ https://robocopacademy.slack.com
 
 https://app.gitkraken.com/glo/board/XSNNoWLZywAP40jN
 
-## Zasady pracy z gitem
+## Zasady pracy z gitem i recenzowania kodu
 
 https://docs.google.com/document/d/1CwH6acwhNRJy0XQbEJneqllY78X9fZBzBM64M8oU6I8/edit?usp=sharing
 
