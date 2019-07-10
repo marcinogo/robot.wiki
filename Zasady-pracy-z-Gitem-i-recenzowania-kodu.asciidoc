@@ -37,7 +37,7 @@ Jak widzisz, domyślny opis zmian zawiera aktualny wynik polecenia git status w 
 
 ==== Pełna dokumentacja gita:
 
-https://git-scm.com/book/pl/v1/Podstawy-Gita-Rejestrowanie-zmian-w-repozytorium
+https://git-scm.com/book/pl/v1/Podstawy-Gita-Rejestrowanie-zmian-w-repozytorium[dokumentacja Git]
 
 ==== Przykład dobrej migawki:
 
@@ -92,7 +92,7 @@ Robiąc recenzje należy szczegółowo opisać rzeczy do poprawy, oraz gdy recen
 
 Recenzja kodu to nie 30 min tylko parę godzin, róbcie je dokładnie i szczegółowo. Fajny artykuł dotyczący dobrych praktyk podczas recenzowania kodu:
 
-https://smartbear.com/learn/code-review/best-practices-for-peer-code-review/
+https://smartbear.com/learn/code-review/best-practices-for-peer-code-review/[Best practices for peer code review]
 
 === Generowanie raportów
 
@@ -109,4 +109,4 @@ Po zrobieniu zadania bierzemy się za recenzowanie innego. Pamiętajcie, każde 
 
 ==== Link do arkusza z listą rzeczy do sprawdzenia przy recenzji
 
-https://docs.google.com/spreadsheets/d/1uuoCgoIVSwmyKQQ84DVPTRfGesfdLNsqI9mUijzng1Y/edit?usp=sharing
+https://docs.google.com/spreadsheets/d/1uuoCgoIVSwmyKQQ84DVPTRfGesfdLNsqI9mUijzng1Y/edit?usp=sharing[Arkusz do recenzji]
