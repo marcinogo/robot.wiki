@@ -1,12 +1,12 @@
 === Zasady pisania migawek
 
-Tytuł migawki - zaczynamy z DUŻEJ litery, forma imperatywna, opis migawki w 1 krótkim zdaniu (NR SPRINTU, NR ZADANIA, co dodaje, co naprawia, usuwa itd) - max 50 znaków
+1. Tytuł migawki - zaczynamy z DUŻEJ litery, forma imperatywna, opis migawki w 1 krótkim zdaniu (NR SPRINTU, NR ZADANIA, co dodaje, co naprawia, usuwa itd) - max 50 znaków
 
-pod tytułem spacja
+2. Pod tytułem spacja
 
-potem ciało migawki (lista zaimplementowanych rzeczy) max 72 znaków w jednej linii
+3. Potem ciało migawki (lista zaimplementowanych rzeczy) max 72 znaków w jednej linii
 
-potem szczegóły implementacji, konkrety itp...
+4. Potem szczegóły implementacji, konkrety itp...
 
 Polecam używać edytora tekstu do pisania migawek, możecie go ustawić następująco jak rzecze dokumentacja gita:
 
@@ -38,8 +38,6 @@ Jak widzisz, domyślny opis zmian zawiera aktualny wynik polecenia git status w 
 ==== Pełna dokumentacja gita:
 
 https://git-scm.com/book/pl/v1/Podstawy-Gita-Rejestrowanie-zmian-w-repozytorium
-
-Trzymajcie się tych zasad bo będzie zadyma w tyle osób przy jednym projekcie.
 
 ==== Przykład dobrej migawki:
 
