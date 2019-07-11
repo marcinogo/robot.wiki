@@ -68,22 +68,22 @@ Migawka, która jest tytułem podczas Pull Request’a ma mieć nazwę “Closes
 
 https://help.github.com/en/articles/closing-issues-using-keywords[GitHub closing issues using keywords]
 
-==== Nazewnictwo gałęzi
+=== Nazewnictwo gałęzi
 
 Odbijamy się od deva!
 
 Gałąź do nowego zadania nazywamy: “numer_zadania#nazwa_zadania”.
 Przed “pull request’em” scalamy lokalnego aktualnego deva do swojej gałęzi i rozwiązujemy wszelkie konflikty, tak aby scalenie do zdalnej gałęzi “dev” był bezproblemowy. Po scaleniu do zdalnego “dev” usuwamy gałązkę.
 
-==== Struktura repozytorium
+=== Struktura repozytorium
 
 image::https://i.imgur.com/RsKoS0X.jpg[Struktura Git]
 
-==== Konwencja pisania testów
+=== Konwencja pisania testów
 
 Piszemy w konwencji Given When Then
 
-=== Nazewnictwo testów
+==== Nazewnictwo testów
 
 `should_expectedBehavior_when_stateUnderTest`
 
@@ -156,10 +156,12 @@ Jeśli projekt ma kilka modułów to dla każdego modułu będą niezależne rap
 
 Po zrobieniu zadania wystawiamy "pull request" i bierzemy się za recenzowanie innego. Pamiętajcie, każde zadanie musi być zatwierdzone przez co najmniej 2 recenzentów. Śmiało można też prosić wybrane osoby o recenzje, jeśli mają na to czas. Zadanie, które przejdzie recenzje powinno znaleźć się w kolumnie “do scalenia” na tablicy zadań. Potem jest scalane do deva. Jeśli dev zostanie scalony z masterem to zadania lądują w kolumnie “wypchnięte i święte” i można je uznać za zamknięte.
 
-==== Link do arkusza z listą rzeczy do sprawdzenia przy recenzji
+=== Link do arkusza z listą rzeczy do sprawdzenia przy recenzji
 
 https://docs.google.com/spreadsheets/d/1uuoCgoIVSwmyKQQ84DVPTRfGesfdLNsqI9mUijzng1Y/edit?usp=sharing[Arkusz do recenzji]
 
-==== Jenkins CI & CD & CD
+=== Jenkins CI & CD & CD
 image::https://www.edureka.co/blog/content/ver.1531477880/uploads/2018/07/Continuous-Integration-vs-Continuous-Delivery-vs-Continuous-Deployment-Continuous-Delivery-Edureka-1.png[CI & CD & CD]
+
+Ciągłe dostarczanie będzie odbywać się stale o określonej godzinie lub po udanym scaleniu mastera z developem (oczywiście przetestowanym). Na serwerze produkcyjnym zawsze będzie trzymana też poprzednia wersja programu, która działała w razie jakichkolwiek problemów z najnowszą wersją.
 
