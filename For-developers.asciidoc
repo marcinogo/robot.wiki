@@ -85,15 +85,15 @@ Piszemy w konwencji Given When Then
 
 ==== Nazewnictwo testów
 
-should_ExpectedBehavior_When_StateUnderTest
+`should_expectedBehavior_when_stateUnderTest`
 
 Przykłady:
 
 [source,java]
 ----
-should_ThrowException_When_AgeLessThan18(){};
-should_FailToWithdrawMoney_ForInvalidAccount(){};
-should_FailToAdmit_IfMandatoryFieldsAreMissing(){};
+should_throwException_when_ageLessThan18(){};
+should_failToWithdrawMoney_forInvalidAccount(){};
+should_failToAdmit_ifMandatoryFieldsAreMissing(){};
 ----
 
 === Lista kroków przy recenzowaniu kodu
