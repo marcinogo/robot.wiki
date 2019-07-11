@@ -68,22 +68,22 @@ Migawka, która jest tytułem podczas Pull Request’a ma mieć nazwę “Closes
 
 https://help.github.com/en/articles/closing-issues-using-keywords[GitHub closing issues using keywords]
 
-=== Nazewnictwo gałęzi
+==== Nazewnictwo gałęzi
 
 Odbijamy się od deva!
 
 Gałąź do nowego zadania nazywamy: “numer_zadania#nazwa_zadania”.
 Przed “pull request’em” scalamy lokalnego aktualnego deva do swojej gałęzi i rozwiązujemy wszelkie konflikty, tak aby scalenie do zdalnej gałęzi “dev” był bezproblemowy. Po scaleniu do zdalnego “dev” usuwamy gałązkę.
 
-=== Struktura repozytorium
+==== Struktura repozytorium
 
 image::https://i.imgur.com/RsKoS0X.jpg[Struktura Git]
 
-=== Konwencja pisania testów
+==== Konwencja pisania testów
 
 Piszemy w konwencji Given When Then
 
-==== Nazewnictwo testów
+=== Nazewnictwo testów
 
 `should_expectedBehavior_when_stateUnderTest`
 
