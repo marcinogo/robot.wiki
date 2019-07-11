@@ -137,7 +137,7 @@ Czy rzeczywiście sprawdzają to co powinny
 Czy testują wszystkie przypadki nie tylko szczęśliwą ścieżkę
 
 
-Robiąc recenzje należy szczegółowo opisać rzeczy do poprawy, oraz gdy recenzja odrzuca “pull request” podać wszelkie powody dlaczego, tak aby z napisanych komentarzy można było jednoznacznie określić co należy poprawić.
+Robiąc recenzję należy szczegółowo opisać rzeczy do poprawy oraz, gdy recenzja odrzuca “pull request” podać wszelkie powody dlaczego, tak aby z napisanych komentarzy można było jednoznacznie określić co jest do poprawy.
 
 Recenzja kodu to nie 30 min tylko parę godzin, róbcie je dokładnie i szczegółowo. Fajny artykuł dotyczący dobrych praktyk podczas recenzowania kodu:
 
@@ -149,8 +149,7 @@ W lokalnym repozytorium odpalamy komendę:
 
 `mvn clean verify site`
 
-Po budowie projektu sprawdzamy raporty znajdujące się w folderze target/site. Polecam odpalić je w przeglądarce.
-Jeśli projekt ma kilka modułów to dla każdego modułu będą niezależne raporty!
+Po budowie projektu sprawdzamy raporty znajdujące się w folderze target/site. Polecam odpalić je w przeglądarce bo mamy proste i przejrzyste GUI. Jeśli projekt ma kilka modułów to dla każdego modułu będą niezależne raporty!
 
 === System recenzowania
 
