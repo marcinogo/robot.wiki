@@ -122,13 +122,13 @@ literówki, poprawny angielski
 
 wszelkie https://blog.codinghorror.com/code-smells/[code smells]
 
-Poprawność testów
+Poprawność testów:
 
 Czy pokrycie jest odpowiednie
 
 Czy testy są dobrze nazwane
 
-Czy pisane w konwencji AAA/GWT
+Czy pisane w konwencji GWT
 
 Czy wybrane testy posiadają Data Provider’y
 
@@ -154,7 +154,7 @@ Jeśli projekt ma kilka modułów to dla każdego modułu będą niezależne rap
 
 === System recenzowania
 
-Po zrobieniu zadania bierzemy się za recenzowanie innego. Pamiętajcie, każde zadanie musi być zatwierdzone przez co najmniej 2 recenzentów. Śmiało można też prosić wybrane osoby o recenzje, jeśli mają na to czas. Zadanie, które przejdzie recenzje powinno znaleźć się w kolumnie “do scalenia” na tablicy zadań. Potem jest scalane do deva. Jeśli dev zostanie scalony z masterem to zadania lądują w kolumnie “wypchnięte i święte” i można je uznać za zamknięte.
+Po zrobieniu zadania wystawiamy "pull request" i bierzemy się za recenzowanie innego. Pamiętajcie, każde zadanie musi być zatwierdzone przez co najmniej 2 recenzentów. Śmiało można też prosić wybrane osoby o recenzje, jeśli mają na to czas. Zadanie, które przejdzie recenzje powinno znaleźć się w kolumnie “do scalenia” na tablicy zadań. Potem jest scalane do deva. Jeśli dev zostanie scalony z masterem to zadania lądują w kolumnie “wypchnięte i święte” i można je uznać za zamknięte.
 
 ==== Link do arkusza z listą rzeczy do sprawdzenia przy recenzji
 
