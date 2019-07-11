@@ -1,3 +1,5 @@
+== Zasady pracy z Gitem i recenzowania kodu
+
 === Zanim stworzymy migawkę...
 
 Obowiązkowo należy zainstalować odpowiednie haki gitowe. Na gałęzi "develop" w repozytorium znajduje się folder git-hooks, w którym znajduje się skrypt "add-hooks". Odpalamy go, pamiętając o uprawnieniach:
