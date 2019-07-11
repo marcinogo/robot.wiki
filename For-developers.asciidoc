@@ -85,15 +85,15 @@ Piszemy w konwencji Given When Then
 
 ==== Nazewnictwo testów
 
-`should_expectedBehavior_when_stateUnderTest`
+`should_expectedBehavior_when_stateUnderTest(){...}`
 
 Przykłady:
 
 [source,java]
 ----
-should_throwException_when_ageLessThan18(){};
-should_failToWithdrawMoney_forInvalidAccount(){};
-should_failToAdmit_ifMandatoryFieldsAreMissing(){};
+should_throwException_when_ageLessThan18(){...};
+should_failToWithdrawMoney_forInvalidAccount(){...};
+should_failToAdmit_ifMandatoryFieldsAreMissing(){...};
 ----
 
 === Lista kroków przy recenzowaniu kodu
@@ -151,13 +151,13 @@ W lokalnym repozytorium odpalamy komendę:
 
 Po budowie projektu sprawdzamy raporty znajdujące się w folderze target/site. Polecam odpalić je w przeglądarce bo mamy proste i przejrzyste GUI. Jeśli projekt ma kilka modułów to dla każdego modułu będą niezależne raporty!
 
-=== System recenzowania
-
-Po zrobieniu zadania wystawiamy "pull request" i bierzemy się za recenzowanie innego. Pamiętajcie, każde zadanie musi być zatwierdzone przez co najmniej 2 recenzentów. Śmiało można też prosić wybrane osoby o recenzje, jeśli mają na to czas. Zadanie, które przejdzie recenzje powinno znaleźć się w kolumnie “do scalenia” na tablicy zadań. Potem jest scalane do deva. Jeśli dev zostanie scalony z masterem to zadania lądują w kolumnie “wypchnięte i święte” i można je uznać za zamknięte.
-
 === Link do arkusza z listą rzeczy do sprawdzenia przy recenzji
 
 https://docs.google.com/spreadsheets/d/1uuoCgoIVSwmyKQQ84DVPTRfGesfdLNsqI9mUijzng1Y/edit?usp=sharing[Arkusz do recenzji]
+
+=== System recenzowania
+
+Po zrobieniu zadania wystawiamy "pull request" i bierzemy się za recenzowanie innego. Pamiętajcie, każde zadanie musi być zatwierdzone przez co najmniej 2 recenzentów. Śmiało można też prosić wybrane osoby o recenzje, jeśli mają na to czas. Zadanie, które przejdzie recenzje powinno znaleźć się w kolumnie “do scalenia” na tablicy zadań. Potem jest scalane do deva. Jeśli dev zostanie scalony z masterem to zadania lądują w kolumnie “wypchnięte i święte” i można je uznać za zamknięte.
 
 === Jenkins CI & CD & CD
 image::https://www.edureka.co/blog/content/ver.1531477880/uploads/2018/07/Continuous-Integration-vs-Continuous-Delivery-vs-Continuous-Deployment-Continuous-Delivery-Edureka-1.png[CI & CD & CD]
