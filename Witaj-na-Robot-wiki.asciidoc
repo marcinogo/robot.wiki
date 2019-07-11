@@ -2,6 +2,6 @@ Welcome to the robot wiki!
 
 == About Robot project
 
-Robot is a program that is meant to roam net in search for free books and promotions.
+Robot is a program that is meant to roam net in search of free books and promotions.
 Once it finds one it gathers all necessary information about book and stores them. 
  
