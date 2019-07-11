@@ -1,3 +1,12 @@
+=== Zanim stworzymy migawkę...
+
+Obowiązkowo należy zainstalować odpowiednie haki gitowe. Na gałęzi "develop" w repozytorium znajduje się folder git-hooks, w którym znajduje się skrypt "add-hooks". Odpalamy go, pamiętając o uprawnieniach:
+
+`chmod +x add-hooks`
+`./add-hooks`
+
+Zainstalowane haki sprawiają, że podczas próby tworzenia migawki projekt zostanie próbnie zbudowany. Jeśli budowa nie przejdzie nie będziemy mogli jej stworzyć.
+
 === Zasady tworzenia migawek
 
 1. Tytuł migawki - zaczynamy z DUŻEJ litery, forma imperatywna, opis migawki w 1 krótkim zdaniu (NR SPRINTU, NR ZADANIA, co dodaje, co naprawia, usuwa itd) - max 50 znaków
