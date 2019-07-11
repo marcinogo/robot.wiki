@@ -159,3 +159,7 @@ Po zrobieniu zadania wystawiamy "pull request" i bierzemy się za recenzowanie i
 ==== Link do arkusza z listą rzeczy do sprawdzenia przy recenzji
 
 https://docs.google.com/spreadsheets/d/1uuoCgoIVSwmyKQQ84DVPTRfGesfdLNsqI9mUijzng1Y/edit?usp=sharing[Arkusz do recenzji]
+
+==== Jenkins CI & CD & CD
+image::https://www.edureka.co/blog/content/ver.1531477880/uploads/2018/07/Continuous-Integration-vs-Continuous-Delivery-vs-Continuous-Deployment-Continuous-Delivery-Edureka-1.png[CI & CD & CD]
+
