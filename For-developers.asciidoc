@@ -1,4 +1,4 @@
-== Zasady pracy z Gitem i recenzowania kodu
+== Zasady pracy z Gitem, recenzowania kodu, konwencje pisania testów, struktura i działanie Jenkins CI
 
 === Zanim stworzymy migawkę...
 
