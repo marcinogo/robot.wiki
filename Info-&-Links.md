@@ -17,3 +17,8 @@ https://docs.google.com/document/d/1JK-ShVt9zawwXOmdISe8Cfri8TZQJ5BtuwgblGnhu5g/
 ## Jenkins
 
 http://80.211.241.126:8080/
+
+## ITBOOK - service provides pieces of information about books
+
+https://api.itbook.store/1.0/new
+https://api.itbook.store/1.0/books/{isbn}
