@@ -1,4 +1,7 @@
 === Praca Z GitKraken
+
+Na niepoprawną pracę z git krakenen są paragrafy i odpowienie urzędy ścigające więc przeczytać dokładnie i się stosować.
+
 ==== Sekcje
 
 1. Kolejka zdarzeń - rzeczy do zrobienia. Dodane tam zadania muszą być odpowiednio oznaczone i opisane. Nikt nie może być przypisany do żadnego zadania w kolejce.
@@ -10,8 +13,22 @@
 
 ==== Tworzenie Kwitków
 
-Robiąc nowe zadanie dodajemy je do kolejki zdarzeń. Należy je dobrze opisać i udokumentować, przypisać odpowiednie epiki. Fajnie też jakby każdy dodał w nim zadania - wtedy możemy powiedzieć, że tablica nas napędza.
+Robiąc nowe zadanie dodajemy je do kolejki zdarzeń. Należy je dobrze opisać i udokumentować, przypisać odpowiednie epiki. Fajnie też jakby od razu dodać w nim zadania - wtedy możemy powiedzieć, że tablica nas napędza. 
 
-==== 
+==== Podejmowania się zadania
+
+Zarówno w kolejce zadań jak i w innych sekcjach jest hierarchia i waga zadań. Przypisując się do zadania kierujemy się priorytetami, nie ilością pracy czy "fajnością zadania"
+
+==== Hierarchia 
+
+idąc od najważniejszych:
+
+1. **FOR REVIEW** - najmniejsza ilość pracy, aby dane zadania uznać za zamknięte
+2. **PRIORITY** - najważniejsze zadanie w danym momencie do wykonania
+3. **PROBLEMATIC** - trzeba szybko określić dlaczego dane zadanie jest problematyczne i jaki ma wpływ na resztę zadań. Czy potrzebna jest pomoc przy rozwiązaniu albo czy nie trzeba przenieść zadania do kolumny "Wstrzymane"
+4. **MUST** - wymaganie, które **musi** znaleźć się w produkcie końcowym
+5. **SHOULD** - wymaganie, które **powinno** znaleźć się w produkcie końcowym
+6. **COULD** - wymaganie, które **może** musi znaleźć się w produkcie końcowym
+
 
  
