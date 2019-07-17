@@ -1,0 +1,17 @@
+=== Praca Z GitKraken
+==== Sekcje
+
+1. Kolejka zdarzeń - rzeczy do zrobienia. Dodane tam zadania muszą być odpowiednio oznaczone i opisane. Nikt nie może być przypisany do żadnego zadania w kolejce.
+2. W trakcie - każde zadanie w tej kolumnie musi być przypisane do conajmniej 1 osoby. Podczas wykonywania zadania szczegółowo dokumentować jego przebieg w komentarzach. Czyli przydatne linki, wystepujące problemy, linki do commitów składających się na zadanie. Koniecznie rozpisać je sobie na zadania i wykreślać je regularnie jeśli nie było rozpisane wcześniej.
+3. Wstrzymane - jeśli zadanie tu wyląduje to w komentarzu **MUSI** być powód wstrzymania. Jeśli powodem wstrzymania jest inne 
+4. Do recenzji - każde zadanie po wykonaniu ląduje w tej sekcji. Aby to miało sens zadanie musi mieć linki do commitów oraz link do "pull requesta" w komentarzu. Należy wtedy wypisać wszelkie osoby robiące to zadanie. Gdy ktoś podejmuje się recenzji przypisujemy się do zadania.
+5. Do poprawy/nie przeszło recenzji - info, że dane zadanko nie przeszło recenzji i konieczna jest poprawa - autorzy poprawiają.
+6. Do scalenia do mastera - codziennie dowiezione funkcjonalności sprawdzone i gotowe do scalenia z masterem lądują w tej sekcji. Wiemy wtedy ile i jakie konkretne rzeczy znajdą się na masterze. Zadnia niefunkcjonalne, na które nie można wystawić PR należy po udokumentowaniu po prostu zamknąć. 
+
+==== Tworzenie Kwitków
+
+Robiąc nowe zadanie dodajemy je do kolejki zdarzeń. Należy je dobrze opisać i udokumentować, przypisać odpowiednie epiki. Fajnie też jakby każdy dodał w nim zadania - wtedy możemy powiedzieć, że tablica nas napędza.
+
+==== 
+
+ 
