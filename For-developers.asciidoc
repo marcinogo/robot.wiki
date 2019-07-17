@@ -84,7 +84,8 @@ image::https://i.imgur.com/RsKoS0X.jpg[Struktura Git]
 Piszemy w konwencji Given When Then
 
 ==== Nazewnictwo testów
-Testy jednostkowe:
+
+====== Testy jednostkowe:
 
 W folderze `./src/test`
 
@@ -94,7 +95,7 @@ W folderze `./src/test`
 public class NazwaTest{...}
 ----
 
-Testy integracyjne:
+====== Testy integracyjne:
 
 W folderze `./src/test-integration`
 
@@ -103,6 +104,8 @@ W folderze `./src/test-integration`
 @Test
 public class NazwaTestIT{...}
 ----
+
+====== Nazwa dla pojedynczego testu:
 
 `should_expectedBehavior_when_stateUnderTest(){...}`
 
