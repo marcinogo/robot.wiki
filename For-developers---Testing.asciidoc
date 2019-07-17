@@ -24,7 +24,7 @@ W folderze `./src/test-integration`
 public class NazwaTestIT{...}
 ----
 
-====== Nazwa dla pojedynczego testu:
+==== Nazwa dla pojedynczego testu:
 
 `should_expectedBehavior_when_stateUnderTest(){...}`
 
