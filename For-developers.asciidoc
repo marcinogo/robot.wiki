@@ -84,6 +84,25 @@ image::https://i.imgur.com/RsKoS0X.jpg[Struktura Git]
 Piszemy w konwencji Given When Then
 
 ==== Nazewnictwo testów
+Testy jednostkowe:
+
+W folderze `./src/test`
+
+[source,java]
+----
+@Test
+public class NazwaTest{...}
+----
+
+Testy integracyjne:
+
+W folderze `./src/test-integration`
+
+[source,java]
+----
+@Test
+public class NazwaTestIT{...}
+----
 
 `should_expectedBehavior_when_stateUnderTest(){...}`
 
