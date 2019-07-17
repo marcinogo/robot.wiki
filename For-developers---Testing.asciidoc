@@ -4,7 +4,7 @@ Piszemy w konwencji Given When Then
 
 ==== Nazewnictwo testów
 
-====== Testy jednostkowe:
+==== Testy jednostkowe:
 
 W folderze `./src/test`
 
@@ -14,7 +14,7 @@ W folderze `./src/test`
 public class NazwaTest{...}
 ----
 
-====== Testy integracyjne:
+==== Testy integracyjne:
 
 W folderze `./src/test-integration`
 
