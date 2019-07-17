@@ -1,42 +1,42 @@
 === Lista kroków przy recenzowaniu kodu
 
-Poprawne budowanie, jeśli projekt nie buduje się na Jenkinsie nawet nie sprawdzamy projektu
+1. Poprawne budowanie, jeśli projekt nie buduje się na Jenkinsie nawet nie sprawdzamy projektu
 
-Czy projekt buduje się bez błędów i ostrzeżeń
+2. Czy projekt buduje się bez błędów i ostrzeżeń
 
-Raporty Checkstyle, Sonara, Spotbugs, Jacoco itd. - czy błędy i ostrzeżenia wygenerowane w raporcie można na pewno zignorować
+3. Raporty Checkstyle, Sonara, Spotbugs, Jacoco itd. - czy błędy i ostrzeżenia wygenerowane w raporcie można na pewno zignorować
 
-Czy jest dokumentacja do publicznych API
+4. Czy jest dokumentacja do publicznych API
 
-Czy dokumentacja jest napisana odpowiednio 
+5. Czy dokumentacja jest napisana odpowiednio 
 
-Czy szczegółowo tłumaczy funkcjonalność i działanie klas i metod.
+6. Czy szczegółowo tłumaczy funkcjonalność i działanie klas i metod.
 
-Czy dokumentacja zawiera odpowiednie tagi i linki (@link, @author itp.)
+7. Czy dokumentacja zawiera odpowiednie tagi i linki (@link, @author itp.)
 
 Sprawdzamy czystość kodu - wg zasad z Clean Code wujka, czyli: 
 
-modyfikatory dostępu
+8. modyfikatory dostępu
 
-martwy kod
+9. obecność martwego kodu
 
-literówki, poprawny angielski
+10. literówki, poprawny angielski
 
-wszelkie https://blog.codinghorror.com/code-smells/[code smells]
+10. wszelkie https://blog.codinghorror.com/code-smells/[code smells]
 
-Poprawność testów:
+11. Poprawność testów:
 
-Czy pokrycie jest odpowiednie
+12. Czy pokrycie jest odpowiednie
 
-Czy testy są dobrze nazwane
+13. Czy testy są dobrze nazwane
 
-Czy pisane w konwencji GWT
+14. Czy pisane w konwencji GWT
 
-Czy wybrane testy posiadają Data Provider’y
+15. Czy wybrane testy posiadają Data Provider’y
 
-Czy rzeczywiście sprawdzają to co powinny
+16. Czy rzeczywiście sprawdzają to co powinny
 
-Czy testują wszystkie przypadki nie tylko szczęśliwą ścieżkę
+17. Czy testują wszystkie przypadki nie tylko szczęśliwą ścieżkę
 
 
 Robiąc recenzję należy szczegółowo opisać rzeczy do poprawy oraz, gdy recenzja odrzuca “pull request” podać wszelkie powody dlaczego, tak aby z napisanych komentarzy można było jednoznacznie określić co jest do poprawy.
