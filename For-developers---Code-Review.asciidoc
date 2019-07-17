@@ -61,11 +61,3 @@ https://docs.google.com/spreadsheets/d/1uuoCgoIVSwmyKQQ84DVPTRfGesfdLNsqI9mUijzn
 
 Po zrobieniu zadania wystawiamy "pull request" i bierzemy się za recenzowanie innego. Pamiętajcie, każde zadanie musi być zatwierdzone przez co najmniej 2 recenzentów. Śmiało można też prosić wybrane osoby o recenzje, jeśli mają na to czas. Zadanie, które przejdzie recenzje powinno znaleźć się w kolumnie “do scalenia” na tablicy zadań. Potem jest scalane do deva. Jeśli dev zostanie scalony z masterem to zadania lądują w kolumnie “wypchnięte i święte” i można je uznać za zamknięte.
 
-=== Jenkins CI & CD & CD
-image::https://www.edureka.co/blog/content/ver.1531477880/uploads/2018/07/Continuous-Integration-vs-Continuous-Delivery-vs-Continuous-Deployment-Continuous-Delivery-Edureka-1.png[CI & CD & CD]
-
-Ciągłe dostarczanie będzie odbywać się stale o określonej godzinie lub po udanym scaleniu mastera z developem (oczywiście przetestowanym). Na serwerze produkcyjnym zawsze będzie trzymana też poprzednia wersja programu, która działała w razie jakichkolwiek problemów z najnowszą wersją.
-
-Fajny arktyuł prosto tłumaczący CI na przykładzie Jenkinsa
-
-https://dzone.com/articles/building-a-continuous-delivery-pipeline-using-jenk[CI & CD & CD]
