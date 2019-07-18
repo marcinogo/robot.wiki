@@ -1,4 +1,4 @@
-== Praca Z GitKraken
+== Praca z GitKraken'em
 
 Na niepoprawną pracę z git krakenen są paragrafy i odpowienie urzędy ścigające więc przeczytać dokładnie i się stosować.
 
@@ -30,5 +30,5 @@ Idąc od najważniejszych:
 5. **SHOULD** - wymaganie, które **powinno** znaleźć się w produkcie końcowym
 6. **COULD** - wymaganie, które **może** musi znaleźć się w produkcie końcowym
 
-
+Oczywiście kombinacja epików daje większy priorytet zadania
  
