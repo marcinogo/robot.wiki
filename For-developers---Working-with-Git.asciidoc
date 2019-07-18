@@ -77,5 +77,5 @@ Przed “pull request’em” scalamy lokalnego aktualnego deva do swojej gałę
 
 === Struktura repozytorium
 
-image::https://imgur.com/a/OV3GUT9[Struktura Git]
+image::https://i.imgur.com/xoxBMOr.jpg[Struktura Git]
 
