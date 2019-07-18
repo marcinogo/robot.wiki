@@ -21,9 +21,9 @@ Zarówno w kolejce zadań jak i w innych sekcjach jest hierarchia i waga zadań.
 
 === Hierarchia 
 
-idąc od najważniejszych:
+Idąc od najważniejszych:
 
-1. **FOR REVIEW** - najmniejsza ilość pracy, aby dane zadania uznać za zamknięte
+1. **FOR REVIEW** - najmniejsza ilość pracy, aby dane zadania uznać za zamknięte co najszybciej przybliżna nas do celu
 2. **PRIORITY** - najważniejsze zadanie w danym momencie do wykonania
 3. **PROBLEMATIC** - trzeba szybko określić dlaczego dane zadanie jest problematyczne i jaki ma wpływ na resztę zadań. Czy potrzebna jest pomoc przy rozwiązaniu albo czy nie trzeba przenieść zadania do kolumny "Wstrzymane"
 4. **MUST** - wymaganie, które **musi** znaleźć się w produkcie końcowym
