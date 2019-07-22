@@ -38,3 +38,5 @@ Pozostałe ważne epiki
 2. odnośnik do zadania/zadań blokujących
 
 **SPRINT#...** - każde zadanie jest przypisane do danego sprintu. Jeśli nie wszystkie z danego zostaną zamknięte to w kolejnym są **PRIORITY**
+
+**EPIKI FUNKCJONALNE** - jak np **MVP**, **CQRS**, itd. odpowiadają konkretnym grupom funkcjonalności, które powinny być dowiezione w danym sprincie. Ich lista oraz szczegółowe wytłumaczenie znajduje się na https://robocopacademy.slack.com/messages/CK59JMP09/?[slacku]
