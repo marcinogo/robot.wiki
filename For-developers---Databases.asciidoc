@@ -1,1 +1,35 @@
-=== To be done
+Obecnie baza danych jest postawiona z domyślną konfiguracją na serwerze heroku oraz jest przypisana do aplikacji bookrobotja7.
+Kredki oraz jej ustawienia znajdują się pod następującym adresem:
+https://data.heroku.com/datastores/9862af10-546a-4d54-8105-90acef42afbc#administration
+
+W przypadku jakiegoś spadku wydajności bazy danych można ją zdiagnozować następującą metodą:
+heroku pg:diagnose --app bookrobotja7
+
+Jeżeli byłyby problemy z połączeniami do bazy danych możemy skorzystać z PgBouncer.
+
+Niektóre kwerendy mogą się wykonywać dłużej i blokować działanie bazy danych. Zwykle takie blokady są wychwytywane i szybko usuwane, ale zdarzają się patologiczne sytuacje i wtedy mozemy ręcznie zabić taką kwerendę metodą:
+heroku pg:kill <tutaj_id_kwerendy>
+Aby zobaczyć kwerendy obecnie wykonywane możemy użyć komendy:
+heroku pg:ps -a bookroobotja7
+
+Możemy podłączyć się pod naszą serwerową bazę zdanie z naszego komputera. Żeby działało musimy mieć oczywiście zainstalowane Postgre na naszym systemie:
+heroku pg:psql -a boookrobotja7
+
+Następnie możemy pobrać sobie aktualne dane na naszą bazę lokalna (np. dla testów).
+heroku pg:pull postgresql-horizontal-53980 mylocaldb --app bookrobotja7
+
+Powyższa komenda tworzy nową lokalną bazędanych o nazwie "mylocaldb" i ściąg wszystkie dane z bazy serweowej postgresql-horizontal-53980.
+
+Możemy sobie ustawić kredki dla naszej lokalnej bazy następującą komendą:
+PGUSER=postgres PGPASSWORD=password heroku pg:pull postgresql-horizontal-53980 mylocaldb --app bookrobotja7
+
+Zmiana kredek dla głównej bazy serwerowej (np. w przypadku gdyby gdzieś wyciekły) można zrobić następującą komendą:
+heroku pg:credentials:rotate postgresql-horizontal-53980
+Login i hasło zawsze generowane są automatycznie przez Heroku, nie ma możliwości wprowadzenia danych manualnie. Heroku pozwala na tworzenie kilku użytkowników bazy danych z różnymi uprawnieniami. Aby tego dokonać należy skorzystać z CLI i przejść przez kroki opisane w poniższym linku:
+https://devcenter.heroku.com/articles/heroku-postgresql-credentials#managing-permissions
+
+Ważne żeby wersja sterownika Postgres JDBC była 9.2, albo wyższa.
+
+Dataclips:
+Heroku udostępnia bardzo przyjemne GUI do tworzenia kwerend do bazy danych, wykonywania ich oraz zbierania statystyk z danej kwerendy. Proponuję pobawić się gdy będziemy już mieć jakieś dane w bazie pod poniższym linkiem:
+https://data.heroku.com/dataclips/create
