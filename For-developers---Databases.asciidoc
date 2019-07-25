@@ -33,3 +33,14 @@ Ważne żeby wersja sterownika Postgres JDBC była 9.2, albo wyższa.
 Dataclips:
 Heroku udostępnia bardzo przyjemne GUI do tworzenia kwerend do bazy danych, wykonywania ich oraz zbierania statystyk z danej kwerendy. Proponuję pobawić się gdy będziemy już mieć jakieś dane w bazie pod poniższym linkiem:
 https://data.heroku.com/dataclips/create
+
+## H2
+
+H2 jest na Arubie w katalogu /home/h2
+
+Aby odpalić bazę należy wejśc do tego katalogu i w konsoli wklepać:
+java -jar h2* -web -webAllowOthers -tcp -tcpAllowOthers -browser
+
+Aby dostac się do bazy nalezy wejśc pod link
+Web Console server running at http://80.211.241.126:9082 (others can connect)
+TCP server running at tcp://80.211.241.126:9092 (others can connect)
