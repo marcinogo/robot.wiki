@@ -1,7 +1,24 @@
-Obecnie baza danych jest postawiona z domyślną konfiguracją na serwerze heroku oraz jest przypisana do aplikacji bookrobotja7.
-Kredki oraz jej ustawienia znajdują się pod następującym adresem:
-https://data.heroku.com/datastores/9862af10-546a-4d54-8105-90acef42afbc#administration
+== Instrukcja do bazy danych
+W pliku znajdują się wskazówki i podstawowe operacje (komendy) wykonywane na bazie danych postawionej na serwerze Heroku/Aruba.
 
+=== Heroku (Postgre)
+
+. Podstawowe informacje
++
+Kredki oraz ustawienia bazy danych można znaleźć pod następującym adresem:
++
+https://data.heroku.com/datastores/9862af10-546a-4d54-8105-90acef42afbc#administration
++
+lub skorzystać z komendy `heroku pg:info -a bookrobotja7` przy użyciu Heorku CLI.
+
+. Reset bazy danych
++
+Często gęsto wymagane jest czyszczenie bazy danych, czy to przy demonstracji aplikacji klientowi, czy w trakcie "testów" na bazie produkcyjnej.
++
+Aby zresetować bazę danych należy skorzystać z komendy `heroku pg:reset URL -a bookrobotja7`
+
+. Diagnoza
++
 W przypadku jakiegoś spadku wydajności bazy danych można ją zdiagnozować następującą metodą:
 heroku pg:diagnose --app bookrobotja7
 
