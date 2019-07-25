@@ -39,7 +39,14 @@ https://data.heroku.com/dataclips/create
 H2 jest na Arubie w katalogu /home/h2
 
 Aby odpalić bazę należy wejśc do tego katalogu i w konsoli wklepać:
-java -jar h2* -web -webAllowOthers -tcp -tcpAllowOthers -browser
+java -jar h2* -web -webAllowOthers -tcp -tcpAllowOthers -browser &
+
+Ampersand jest ważny, bo inaczej proces odpali się w konsoli i po zamknięciu konsoli proces umrze.
+
+Jak więc potem zabić proces H2?
+sudo netstat -plnt | grep 9082
+ps aux | grep <nr pidu który odczytamy>
+a potem kill -9 <nr pid> i po robocie 
 
 Aby dostac się do bazy nalezy wejśc pod link
 Web Console server running at http://80.211.241.126:9082 (others can connect)
