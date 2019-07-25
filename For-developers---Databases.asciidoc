@@ -47,7 +47,7 @@ Jak więc potem zabić proces H2?
 
 sudo netstat -plnt | grep 9082
 
-ps aux | grep <nr pidu który odczytamy>
+upewnijmy się, czy to jest ten proces:  ps aux | grep <nr pidu który odczytamy>
 
 a potem kill -9 <nr pid> i po robocie 
 
