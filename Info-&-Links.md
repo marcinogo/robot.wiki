@@ -10,6 +10,13 @@ https://app.gitkraken.com/glo/board/XSNNoWLZywAP40jN
 
 https://bookrobotja7.herokuapp.com/
 
+## H2 na Arubie
+
+Web Console server running at http://80.211.241.126:9082 (others can connect)
+TCP server running at tcp://80.211.241.126:9092 (others can connect)
+
+
+
 ## Wymagania
 
 https://docs.google.com/document/d/1JK-ShVt9zawwXOmdISe8Cfri8TZQJ5BtuwgblGnhu5g/edit?usp=sharing
