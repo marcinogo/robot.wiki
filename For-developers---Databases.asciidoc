@@ -1,57 +1,72 @@
 == Instrukcja do bazy danych
 W pliku znajdują się wskazówki i podstawowe operacje (komendy) wykonywane na bazie danych postawionej na serwerze Heroku/Aruba.
 
-=== Heroku (Postgre)
+=== Heroku (PostgreSQL)
 
-. Podstawowe informacje
+. *Podstawowe informacje*
 +
 Kredki oraz ustawienia bazy danych można znaleźć pod następującym adresem:
 +
-https://data.heroku.com/datastores/9862af10-546a-4d54-8105-90acef42afbc#administration
+https://data.heroku.com/
 +
 lub skorzystać z komendy `heroku pg:info -a bookrobotja7` przy użyciu Heorku CLI.
 
-. Reset bazy danych
+. *Reset bazy danych*
 +
 Często gęsto wymagane jest czyszczenie bazy danych, czy to przy demonstracji aplikacji klientowi, czy w trakcie "testów" na bazie produkcyjnej.
 +
-Aby zresetować bazę danych należy skorzystać z komendy `heroku pg:reset URL -a bookrobotja7`
+Aby zresetować bazę danych należy skorzystać z komendy `heroku pg:reset URL -a bookrobotja7`, gdzie *URL* jest to unikalna nazwa bazy danych, którą możemy pobrać korzystając z komendy `heorku pg:info -a bookrobotja7` tak jak na zamieszczonym obrazku:
 
-. Diagnoza
+. *Diagnoza*
 +
-W przypadku jakiegoś spadku wydajności bazy danych można ją zdiagnozować następującą metodą:
-heroku pg:diagnose --app bookrobotja7
-
-Jeżeli byłyby problemy z połączeniami do bazy danych możemy skorzystać z PgBouncer.
-
-Niektóre kwerendy mogą się wykonywać dłużej i blokować działanie bazy danych. Zwykle takie blokady są wychwytywane i szybko usuwane, ale zdarzają się patologiczne sytuacje i wtedy mozemy ręcznie zabić taką kwerendę metodą:
-heroku pg:kill <tutaj_id_kwerendy>
+W przypadku jakiegoś spadku wydajności bazy danych można ją zdiagnozować następującą komendą:
++
+`heroku pg:diagnose --app bookrobotja7`
++
+Kolejnym dobrym narzędziem do rozwiązywania problemów, tym razem nadmierną liczbą połączeń, jest program *PgBouncer*.
++
+Niektóre kwerendy mogą się wykonywać dłużej i blokować działanie bazy danych. Zwykle takie blokady są wychwytywane i szybko usuwane, ale zdarzają się patologiczne sytuacje i wtedy możemy ręcznie zabić taką kwerendę komendą:
++
+`heroku pg:kill <tutaj_id_kwerendy>`
++
 Aby zobaczyć kwerendy obecnie wykonywane możemy użyć komendy:
-heroku pg:ps -a bookroobotja7
+`heroku pg:ps -a bookroobotja7`
 
-Możemy podłączyć się pod naszą serwerową bazę zdanie z naszego komputera. Żeby działało musimy mieć oczywiście zainstalowane Postgre na naszym systemie:
-heroku pg:psql -a boookrobotja7
+. *Lokalna baza danych*
++
+Możemy podłączyć się zdalnie pod serwerową bazę z naszego komputera. Żeby to zadziałało musimy mieć oczywiście zainstalowane PostgreSQL na naszym systemie. Ważne żeby wersja sterownika Postgres JDBC była 9.2, albo wyższa.
++
+Następnie możemy się podłączyć komendą: `heroku pg:psql -a boookrobotja7`
++
+Możemy pobrać aktualne dane na naszą bazę lokalna (np. dla testów) korzystając z poniższej komendy:
++
+`heroku pg:pull postgresql-horizontal-53980 mylocaldb --app bookrobotja7`
++
+Powyższa komenda tworzy nową lokalną bazę danych o nazwie "mylocaldb" i ściąga wszystkie dane z bazy serwerowej postgresql-horizontal-53980.
++
+Możemy ustawić kredki dla naszej lokalnej bazy następującą komendą:
++
+`PGUSER=postgres PGPASSWORD=password heroku pg:pull postgresql-horizontal-53980 mylocaldb --app bookrobotja7`
 
-Następnie możemy pobrać sobie aktualne dane na naszą bazę lokalna (np. dla testów).
-heroku pg:pull postgresql-horizontal-53980 mylocaldb --app bookrobotja7
-
-Powyższa komenda tworzy nową lokalną bazędanych o nazwie "mylocaldb" i ściąg wszystkie dane z bazy serweowej postgresql-horizontal-53980.
-
-Możemy sobie ustawić kredki dla naszej lokalnej bazy następującą komendą:
-PGUSER=postgres PGPASSWORD=password heroku pg:pull postgresql-horizontal-53980 mylocaldb --app bookrobotja7
-
+. *Zmiana danych do logowania*
++
 Zmiana kredek dla głównej bazy serwerowej (np. w przypadku gdyby gdzieś wyciekły) można zrobić następującą komendą:
-heroku pg:credentials:rotate postgresql-horizontal-53980
-Login i hasło zawsze generowane są automatycznie przez Heroku, nie ma możliwości wprowadzenia danych manualnie. Heroku pozwala na tworzenie kilku użytkowników bazy danych z różnymi uprawnieniami. Aby tego dokonać należy skorzystać z CLI i przejść przez kroki opisane w poniższym linku:
++
+`heroku pg:credentials:rotate postgresql-horizontal-53980`
++
+Login i hasło są generowane automatycznie przez Heroku, nie ma możliwości wprowadzenia danych manualnie. 
++
+Heroku pozwala na tworzenie kilku użytkowników bazy danych z różnymi uprawnieniami. Aby tego dokonać należy skorzystać z CLI i przejść przez kroki opisane w poniższym linku:
++
 https://devcenter.heroku.com/articles/heroku-postgresql-credentials#managing-permissions
 
-Ważne żeby wersja sterownika Postgres JDBC była 9.2, albo wyższa.
-
-Dataclips:
-Heroku udostępnia bardzo przyjemne GUI do tworzenia kwerend do bazy danych, wykonywania ich oraz zbierania statystyk z danej kwerendy. Proponuję pobawić się gdy będziemy już mieć jakieś dane w bazie pod poniższym linkiem:
+. *Dataclips*
++
+Heroku udostępnia bardzo przyjemne GUI do tworzenia kwerend do bazy danych, wykonywania ich oraz zbierania statystyk z danej kwerendy. Klarowna instrukcja do tworzenia i zarządzania "dataclipsami" znajduje się pod poniższym linkiem:
++
 https://data.heroku.com/dataclips/create
 
-## H2
+=== Aruba (H2)
 
 H2 jest na Arubie w katalogu /home/h2
 
