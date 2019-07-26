@@ -9,8 +9,6 @@ Kredki oraz ustawienia bazy danych można znaleźć pod następującym adresem:
 +
 https://data.heroku.com/
 +
-image::https://imgur.com/nMItNSJ[Heroku Data]
-+
 lub skorzystać z komendy `heroku pg:info -a bookrobotja7` przy użyciu Heorku CLI.
 
 . *Reset bazy danych*
