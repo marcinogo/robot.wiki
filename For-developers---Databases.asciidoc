@@ -87,3 +87,9 @@ a potem kill -9 <nr pid> i po robocie
 Aby dostac się do bazy nalezy wejśc pod link
 Web Console server running at http://80.211.241.126:9082 (others can connect)
 TCP server running at tcp://80.211.241.126:9092 (others can connect)
+
+Ustawienie H2 jako usługi:
+
+tutaj jest tutorial
+https://dzone.com/articles/run-your-java-application-as-a-service-on-ubuntu
+
