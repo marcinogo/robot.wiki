@@ -93,3 +93,9 @@ Ustawienie H2 jako usługi:
 tutaj jest tutorial
 https://dzone.com/articles/run-your-java-application-as-a-service-on-ubuntu
 
+inne pomocne komendy
+vim /etc/systemd/system/h2.service
+
+vim h2-start.sh
+
+sudo chmod u+x h2-start.sh
