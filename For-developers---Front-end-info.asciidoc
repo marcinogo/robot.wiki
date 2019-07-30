@@ -1,1 +1,21 @@
-=== To be done
+
+=== Zanim stworzymy projekt
+
+Zanim zaczniemy, upewnij się czy masz zaintalowanego Node.js oraz npm package manager.
+
+
+==== Node.js
+
+Angular wymaga Node.js w wersji 10.9.0 lub starszej:
+
+- Aby sprawdzić wersje, odpal `node -v` w terminalu
+- Aby zainstalować Node.js odwiedź nodejs.org[nodejs.org]
+
+
+==== NPM
+
+Aplikacje angularowe opierają się na zależnościach i bibliotekach zarządzanych za pomocą npm package manager.
+
+https://docs.npmjs.com/cli/install[Tutaj] link do instalacji.
+
+Aby sprawdzić czy posiada się zainstalowanego klienta npm należy odpalić `npm -v` w terminalu
