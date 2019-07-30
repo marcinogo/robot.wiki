@@ -19,3 +19,22 @@ Aplikacje angularowe opierają się na zależnościach i bibliotekach zarządzan
 https://docs.npmjs.com/cli/install[Tutaj] link do instalacji.
 
 Aby sprawdzić czy posiada się zainstalowanego klienta npm należy odpalić `npm -v` w terminalu
+
+=== Angular Cli
+
+Używasz Angular CLI do tworzenia projektów, generowania kodu aplikacji i biblioteki oraz wykonywania różnych bieżących zadań programistycznych, takich jak testowanie, pakowanie i wdrażanie.
+
+Aby zainstalować CLI za pomocą npm, otwórz okno terminalu i wprowadź następujące polecenie: `npm install -g @angular/cli`
+
+
+== Odpalenie aplikacji
+
+Aby odpalić aplikację należy wprowadzić następujące polecenia:
+
+ `ng build --aot --prod`
+
+a następnie 
+
+ `node server.js` 
+
+Aplikacja powinna działać pod adresem http://localhost:8080
