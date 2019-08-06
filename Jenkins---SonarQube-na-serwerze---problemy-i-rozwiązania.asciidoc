@@ -1,5 +1,5 @@
 == Co posiadaliśmy
-* serwer *https://www.arubacloud.pl/[ArubaCloud]* (najpierw medium / potem zwiększenie na large),
+* serwer *https://www.arubacloud.pl/[ArubaCloud]* (medium),
 * *https://jenkins.io/[Jenkins]* zainstalowany na serwerze i działający na porcie `8080`
 * *https://www.sonarqube.org/[SonarQube]* zainstalowany na serwierze i działający na porcie `9000`.
 
