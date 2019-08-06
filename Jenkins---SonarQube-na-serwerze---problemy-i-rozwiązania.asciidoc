@@ -53,7 +53,7 @@ Rozwiązaniem pierwszego problemu była edycja pliku `sonar.properties`. Zmieni�
 
 == Ustawienia Jenkinsa i SonarQube
 
-== Aktualizacja oprograsmowania
+== Aktualizacja oprogramowania
 
 == Wydajność
 
