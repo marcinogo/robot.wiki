@@ -96,4 +96,4 @@ Jak na razie problemy opisane wcześniej nie powróciły.
 * konta użytkowników w *Jenkinsie* i macierz uprawnień,
 * przemyślenie bramek jakościowych i ich lepsza konfiguracja w *SonarQube*,
 * podpięcie testów wydajnościowych do rurociągu / jako nowy projekt w *Jenkinsie* (możliwe, że wykonywanych z użyciem narzędzia *https://gatling.io/[Gatling]*),
-* wystawienie naszej aplikacji *https://bookrobot-front.herokuapp.com/[Robot]* na głównej stronie domeny.
+* wystawienie naszej aplikacji *https://bookrobot-front.herokuapp.com/[Robot]* na głównej stronie naszej domeny.
