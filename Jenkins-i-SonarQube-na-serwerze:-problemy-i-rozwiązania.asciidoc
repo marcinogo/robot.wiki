@@ -77,7 +77,10 @@ Możliwe, że edycja tych dwóch plików nie jest potrzeba w przypadku konfigura
 
 === Problem
 
+https://stackoverflow.com/questions/42300463/elasticsearch-bootstrap-checks-failing
+
 === Rozwiązanie
+
 
 == Wydajność
 
