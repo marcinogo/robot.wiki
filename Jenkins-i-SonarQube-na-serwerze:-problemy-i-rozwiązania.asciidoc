@@ -103,10 +103,14 @@ Jak na razie problemy opisane wcześniej nie powróciły.
 
 == Co dalej?
 
+Poniżej znajdują się propozycje jak ulepszyć / rozwinąć nasz serwer oraz CI / CD.
+
 * rurociąg (pipeline) dla projektów w Jenkinsie (spięcie kilku projektów oraz gałęzi w jeden ciąg z testami jednostkowymi, integracyjnymi, bramkami jakościowymi *SonarQube*, oczekiwaniem na recenzje - czyli pełne CI / CD uruchamiane przez proźbę o scalenie z gałęzią gita `develop`)
 * nadanie kontekstu *Jenkinsowi* tak by nie był on na głównej stronie naszej domeny, ale pod zasobem,
 * konta użytkowników w *Jenkinsie* i macierz uprawnień,
 * przemyślenie bramek jakościowych i ich lepsza konfiguracja w *SonarQube*,
 * podpięcie testów wydajnościowych do rurociągu / jako nowy projekt w *Jenkinsie* (możliwe, że wykonywanych z użyciem narzędzia *https://gatling.io/[Gatling]*),
 * wystawienie naszej aplikacji *https://bookrobot-front.herokuapp.com/[Robot]* na głównej stronie naszej domeny,
+* poprawienie ewentualnych błędów w konfiguracji,
+* załatanie luk bezpieczeństwa,
 * zmiana instalacji *Jenkinsa* i *SonarQube* na dokery.
