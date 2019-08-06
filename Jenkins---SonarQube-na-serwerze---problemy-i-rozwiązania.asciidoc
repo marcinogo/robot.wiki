@@ -51,9 +51,21 @@ Rozwiązaniem pierwszego problemu była edycja pliku `sonar.properties`. Zmieni�
 
 == Baza danych dla SonarQube
 
+=== Problem
+
+=== Rozwiązanie
+
 == Ustawienia Jenkinsa i SonarQube
 
+=== Problem
+
+=== Rozwiązanie
+
 == Aktualizacja oprogramowania
+
+=== Problem
+
+=== Rozwiązanie
 
 == Wydajność
 
