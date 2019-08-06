@@ -15,7 +15,12 @@ Naszą domeną został http://jenkins-nasz-pan.pl.
 
 Kolejnym krokiem było skojarzenie domeny z `<numerem IP serwera>` i `<portu na serwerze>`. Nie jestem w stanie dokłądnie opisać co skłądało się na ten krok ponieważ nie jestem osobą, która go wykonałą i / lub nadzorowała. Przypuszczam jednak (biorąc pod uwagę moje późniejsze doświadczenia), że składały się na niego konfiguracja plików `Apache2` takich jak: `/apache2/ports.conf`, `/apache2/sites-available/000-default.conf` oraz `/apache2/sites-available/default-ssl.conf`.
 
-Następnie uzyskanie samego certyfgikatu nie stanowiło już problemu. Użylismy https://certbot.eff.org/lets-encrypt/ubuntuxenial-apache[instrukcji]. Nasz serwer stał się https://www.ssllabs.com/ssltest/analyze.html?d=jenkins-nasz-pan.pl[certyfikowany].
+Następnie uzyskanie samego certyfgikatu nie stanowiło już problemu. Użylismy https://certbot.eff.org/lets-encrypt/ubuntuxenial-apache[instrukcji]. W pliku `/apache2/sites-available/default-ssl.conf` utworzone zostały deklaracje: `SSLCertificateFile`, `SSLCertificateKeyFile` oraz `Include`, a w odpowiedniej lokalizacji dodane zostały klucz prywatny oraz publiczny naszego certyfikatu. Nasz serwer stał się https://www.ssllabs.com/ssltest/analyze.html?d=jenkins-nasz-pan.pl[certyfikowany].
+
+=== Co to?
+
+* Signature algorithm: SHA256withRSA -
+* Key: RSA 2048 bits (e 65537) - 
 
 == Kontekst SonarQube
 
