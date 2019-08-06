@@ -83,5 +83,5 @@ Jak na razie problemy opisane wcześniej nie powróciły.
 * nadanie kontekstu *Jenkinsowi* tak by nie był on na głównej stronie naszej domeny, ale pod zasobem,
 * konta użytkowników w *Jenkinsie* i macierz uprawnień,
 * przemyślenie bramek jakościowych i ich lepsza konfiguracja w *SonarQube*,
-* podpięcie testów wydajnościowych do rurociągu / jako nowy projekt w *Jenkinsie* (możliwe, że wykonywanych z użyciem narzędzia *Gatling*),
+* podpięcie testów wydajnościowych do rurociągu / jako nowy projekt w *Jenkinsie* (możliwe, że wykonywanych z użyciem narzędzia *https://gatling.io/[Gatling]*),
 * wystawienie naszej aplikacji *https://bookrobot-front.herokuapp.com/[Robot]* na głównej stronie domeny.
