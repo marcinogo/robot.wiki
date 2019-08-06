@@ -1,4 +1,9 @@
-== Co posiadaliśmy
+== Z czym mamy do czynienia
+
+WARNING: Poniższy opis jest rozwiązaniem naszego problemu. Możliwe jest, że w wielu miejscach w konfiguracji popełniono błędy lub utworzono wyjątki bezpieczeństwa. Używasz na własną odpowiewdzialność.
+
+== Stan początkowy
+
 * serwer *https://www.arubacloud.pl/[ArubaCloud]* (medium),
 * *https://jenkins.io/[Jenkins]* zainstalowany na serwerze i działający na porcie `8080`
 * *https://www.sonarqube.org/[SonarQube]* zainstalowany na serwierze i działający na porcie `9000`.
@@ -18,7 +23,7 @@ Rozwiązaniem problemu pierwszego była instalacja serwera HTTP w postaci https:
 
 Naszą domeną został http://jenkins-nasz-pan.pl.
 
-Kolejnym krokiem było skojarzenie domeny z `<numerem IP serwera>` i `<portu na serwerze>`. Nie wiem co dokładnie składało się na rozwiązanie, ponieważ nie jestem osobą, która go wykonała i / lub nadzorowała. Przypuszczam jednak (biorąc pod uwagę moje późniejsze doświadczenia), że składały się na niego konfiguracja plików *Apache2* takich jak: `/etc/apache2/ports.conf`, `/etc/apache2/sites-available/000-default.conf` oraz `/etc/apache2/sites-available/default-ssl.conf`, oraz odpowiednie ustawienia w panelu użytkownika usługi hostingowej.
+[[anchor-1]]Kolejnym krokiem było skojarzenie domeny z `<numerem IP serwera>` i `<portu na serwerze>`. Nie wiem co dokładnie składało się na rozwiązanie, ponieważ nie jestem osobą, która go wykonała i / lub nadzorowała. Przypuszczam jednak (biorąc pod uwagę moje późniejsze doświadczenia), że składały się na niego konfiguracja plików *Apache2* takich jak: `/etc/apache2/ports.conf`, `/etc/apache2/sites-available/000-default.conf` oraz `/etc/apache2/sites-available/default-ssl.conf`, oraz odpowiednie ustawienia w panelu użytkownika usługi hostingowej.
 
 Następnie uzyskanie samego certyfikatu nie stanowiło już problemu. Użylismy https://certbot.eff.org/lets-encrypt/ubuntuxenial-apache[instrukcji]. W pliku 'default-ssl.conf' w deklaraci `<VirtualHost *:443>` dodane zostały deklaracje: `SSLCertificateFile`, `SSLCertificateKeyFile` oraz `Include`, a w odpowiedniej lokalizacji dodane zostały klucz prywatny oraz publiczny naszego certyfikatu. Nasz serwer stał się https://www.ssllabs.com/ssltest/analyze.html?d=jenkins-nasz-pan.pl[certyfikowany].
 
@@ -43,6 +48,8 @@ Sednem problemu była niewłaściwa konfiguracja w pliku `/opt/sonarqube/conf/so
 
 Rozwiązaniem pierwszego problemu była edycja pliku `sonar.properties`. Zmieniłem wartość `sonar.web.host=` z `127.0.0.1` (`localhost`) na IP serwera `80.211.241.126`. Zaktualizowałem też wpis `sonar.web.context=` o kontekst w formie `/sonar` tak by *SonarQube* był dostępny pod zasobem domeny `/sonar`. Wymagane to było dlatego, że jak już wspomniałem, na głównej stronie domeny http://jenkins-nasz-pan.pl znajdował się już *Jenkins* i brak nadania kontekstu dla *Sonara* powodował konflikty.
 
+Na tym etapie do wyjąktów (allow) zapory (firewall) serwera dodane zostały również porty `8080` i `9000`.
+
 == Proxy
 
 === Problem
@@ -50,7 +57,9 @@ Po rozwiązaniu poprzednich problemów pojawił się kolejny. Mimo tego, że htt
 
 === Rozwiązanie
 
-Rozwiązaniem problemu była odpowiednia konfiguracja https://www.digitalocean.com/community/questions/how-to-enable-ssl-for-both-jenkins-and-sonarqube-running-on-the-same-server[`proxy`] w pliku konfiguracyjnym *Apache2* `/etc/apache2/mods-enabled/proxy.conf`. Została ona wzbogacona o informacje o właścicielu serwera, jak pokazano to w https://docs.sonarqube.org/latest/setup/operate-server/[dokumentacji (sekcja _Using an Apache Proxy_)] do *SonarQube*. Dodatkowo w pliku `000-default.conf` zdefiniowane zostało stałe przekierowanie z portu https://serverfault.com/questions/769724/redirect-one-vhost-to-another-vhost-with-ssl-in-apache[`80`]. W pliku `default-ssl.conf` wzbogacono definicję '<VirtualHost *:443>' o odpowiadająca konfigurację ze wspomnianego wcześniej `proxy.conf`.
+Rozwiązaniem problemu była odpowiednia konfiguracja https://www.digitalocean.com/community/questions/how-to-enable-ssl-for-both-jenkins-and-sonarqube-running-on-the-same-server[`proxy`] w pliku konfiguracyjnym *Apache2* `/etc/apache2/mods-enabled/proxy.conf`. Została ona wzbogacona o informacje o właścicielu serwera, jak pokazano to w https://docs.sonarqube.org/latest/setup/operate-server/[dokumentacji (sekcja _Using an Apache Proxy_)] do *SonarQube*. Dodatkowo w pliku `000-default.conf` zdefiniowane zostało stałe przekierowanie z portu https://serverfault.com/questions/769724/redirect-one-vhost-to-another-vhost-with-ssl-in-apache[`80`] (tylko deklaracja dla `<VirtualHost *:80>`. Deklaracja ta zostałą zasadniczo wykonana już na etapie xref:anchor-1[łączenia naszego serwera z domeną]. W pliku `default-ssl.conf` wzbogaciłem definicję `<VirtualHost *:443>` o odpowiadająca konfigurację ze wspomnianego wcześniej `proxy.conf`.
+
+Możliwe, że edycja tych dwóch plików nie jest potrzeba w przypadku konfiguracji pliku `proxy.conf` i można ją pominąć.
 
 == Baza danych dla SonarQube
 
