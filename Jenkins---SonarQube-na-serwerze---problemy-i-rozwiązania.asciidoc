@@ -22,7 +22,7 @@ Kolejnym krokiem było skojarzenie domeny z `<numerem IP serwera>` i `<portu na 
 
 Następnie uzyskanie samego certyfikatu nie stanowiło już problemu. Użylismy https://certbot.eff.org/lets-encrypt/ubuntuxenial-apache[instrukcji]. W pliku 'default-ssl.conf' utworzone zostały deklaracje: `SSLCertificateFile`, `SSLCertificateKeyFile` oraz `Include`, a w odpowiedniej lokalizacji dodane zostały klucz prywatny oraz publiczny naszego certyfikatu. Nasz serwer stał się https://www.ssllabs.com/ssltest/analyze.html?d=jenkins-nasz-pan.pl[certyfikowany].
 
-=== Co to?
+=== Glosariusz
 
 W kontekście sprawdzenia, czy i jak nasz serwer jest certyfikowany, pojawiły się dwa pytania od klienta technicznego.
 Mianowicie czym są:
