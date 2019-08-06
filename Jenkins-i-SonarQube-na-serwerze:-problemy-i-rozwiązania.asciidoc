@@ -1,6 +1,6 @@
 == Z czym mamy do czynienia
 
-WARNING: Poniższy opis jest rozwiązaniem naszego problemu. Możliwe jest, że w wielu miejscach w konfiguracji popełniono błędy lub utworzono wyjątki bezpieczeństwa. Używasz na własną odpowiewdzialność.
+WARNING: Poniższy opis jest rozwiązaniem *naszego* problemu. Możliwe jest, że w wielu miejscach w konfiguracji popełniono błędy lub utworzono wyjątki bezpieczeństwa. Używasz na własną odpowiewdzialność.
 
 == Stan początkowy
 
