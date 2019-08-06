@@ -35,7 +35,7 @@ Mianowicie czym są:
 
 === Problem
 
-Główna stron naszego serwera został *Jenkins*. Na tym etapie problemem był zewnętrzny dostęp do *SonarQube*. Posiadaliśmy tak owy bezpośrednio w GUI serwera pod adresem `http://localhost:9000`.
+Główna stroną naszego serwera został *Jenkins*. Na tym etapie problemem był zewnętrzny dostęp do *SonarQube*. Posiadaliśmy takowy bezpośrednio w GUI serwera pod adresem `http://localhost:9000`.
 
 Sednem problemu była niewłaściwa konfiguracja w pliku `/opt/sonarqube/conf/sonar.properties`.
 
