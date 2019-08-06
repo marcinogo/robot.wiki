@@ -10,7 +10,7 @@ Do certyfikowania serwera niezbędne jest otrzymanie certyfikatu dla naszej dome
 
 Ponieważ mieliśmy dostęp do powłoki serwera, mogliśmy użyć zalecanego przez dokumentację https://certbot.eff.org/[Certbota]. Tu napotkaliśmy dwa pierwsze problemy.
 
-Przy pierwszym podejściu na naszym serwerze (maszyna) nie było zainstalowanego serwera HTTP (oprogramowanie). Dlatego też (co wynikało z naszej niewiedzy) byliśmy zmuszeni walczyć z instrukcją dla https://certbot.eff.org/lets-encrypt/ubuntuxenial-other[innego serwera niż wymienione]. Problemem jest taki, że nie było zainstalowanego serwera HTTP. Drugi problem, który napotkaliśmy to wymóg posiadania domeny, którą można certyfikować. Nie można po prostu uzyskać certyfikatu dla `<numeru IP serwera>` oraz `<portu na serwerze>`.
+Przy pierwszym podejściu na naszym serwerze (maszyna) nie było zainstalowanego serwera HTTP (oprogramowanie). Dlatego też (co wynikało z naszej niewiedzy) byliśmy zmuszeni walczyć z instrukcją dla https://certbot.eff.org/lets-encrypt/ubuntuxenial-other[innego serwera niż wymienione]. Problemem było brak zainstalowanego serwera HTTP. Drugi problem, który napotkaliśmy to wymóg posiadania domeny, którą można certyfikować. Nie można po prostu uzyskać certyfikatu dla `<numeru IP serwera>` oraz `<portu na serwerze>`.
 
 === Rozwiązanie
 
