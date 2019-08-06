@@ -41,7 +41,7 @@ Sednem problemu była niewłaściwa konfiguracja w pliku `/opt/sonarqube/conf/so
 
 === Rozwiązanie
 
-Rozwiązaniem pierwszego problemu była edycja pliku `sonar.properties`. Zmieniłem wartość `sonar.web.host=` z `127.0.0.1` (`localhost`) na IP serwera `80.211.241.126`. Zaktualizowałem też wpis `sonar.web.context=` o ścieżkę do zasobów w formie `/sonar` tak by *SonarQube* był dostępny pod zasobem domeny `/sonar`. Wymagane to było dlatego, że jak już wspomniałem, na głównej stronie domeny http://jenkins-nasz-pan.pl znajdował się już *Jenkins* i brak nadania kontekstu dla *Sonara* powodował konflikty.
+Rozwiązaniem pierwszego problemu była edycja pliku `sonar.properties`. Zmieniłem wartość `sonar.web.host=` z `127.0.0.1` (`localhost`) na IP serwera `80.211.241.126`. Zaktualizowałem też wpis `sonar.web.context=` o kontekst w formie `/sonar` tak by *SonarQube* był dostępny pod zasobem domeny `/sonar`. Wymagane to było dlatego, że jak już wspomniałem, na głównej stronie domeny http://jenkins-nasz-pan.pl znajdował się już *Jenkins* i brak nadania kontekstu dla *Sonara* powodował konflikty.
 
 == Proxy
 
