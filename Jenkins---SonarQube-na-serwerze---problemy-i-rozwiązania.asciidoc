@@ -35,7 +35,7 @@ Mianowicie czym są:
 
 === Problem
 
-Główna stroną naszego serwera został *Jenkins*. Na tym etapie problemem był brak zewnętrznego dostępu (z dowolnego klienta pod adresem `http://<IP serwera:port>`) do *SonarQube*. Posiadaliśmy takowy tylko poprzez GUI (dostępnym w panelu klienta https://www.arubacloud.pl/[ArubaCloud]) serwera pod adresem `http://localhost:9000`.
+Główną stroną naszego serwera został *Jenkins*. Na tym etapie problemem był brak zewnętrznego dostępu (z dowolnego klienta pod adresem `http://<IP serwera:port>`) do *SonarQube*. Posiadaliśmy takowy tylko poprzez GUI (dostępnym w panelu klienta https://www.arubacloud.pl/[ArubaCloud]) serwera pod adresem `http://localhost:9000`.
 
 Sednem problemu była niewłaściwa konfiguracja w pliku `/opt/sonarqube/conf/sonar.properties`.
 
