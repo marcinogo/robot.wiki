@@ -46,8 +46,11 @@ Rozwiązaniem pierwszego problemu była edycja pliku `sonar.properties`. Zmieni�
 == Proxy
 
 === Problem
+Po rozwiązaniu poprzednich problemów pojawił się kolejny. Mimo tego, że https://jenkins-nasz-pan.pl było certyfikowane, nie można było tego samego powiedzieć o http://jenkins-nasz-pan.pl/sonar. Zasób, pod którym znajdował się *SonarQube* nie posiadał certyfikatu SSL i próba użycia protokołu `HTTPS` by się z nim połączyć, kończyła się kodem odpowiedzi `503 Service Unavailable`.
 
 === Rozwiązanie
+
+Rozwiązaniem problemu była odpowiednia konfiguracja `proxy` na serwerze *Apache2*.
 
 == Baza danych dla SonarQube
 
