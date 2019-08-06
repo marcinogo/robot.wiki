@@ -1,6 +1,7 @@
 == Co posiadaliśmy
-* serwer ArubaCloud (medium /large),
-* Jenkins zainstalowany na serwerze i działający na porcie `8080`.
+* serwer *https://www.arubacloud.pl/[ArubaCloud]* (najpierw medium / potem zwiększenie na large),
+* *https://jenkins.io/[Jenkins]* zainstalowany na serwerze i działający na porcie `8080`
+* *https://www.sonarqube.org/[SonarQube]* zainstalowany na serwierze i działający na porcie `9000`.
 
 == Certyfikacja SSL / TSL serwera
 
@@ -17,9 +18,9 @@ Rozwiązaniem problemu pierwszego była instalacja serwera HTTP w postaci https:
 
 Naszą domeną został http://jenkins-nasz-pan.pl.
 
-Kolejnym krokiem było skojarzenie domeny z `<numerem IP serwera>` i `<portu na serwerze>`. Nie wiem co dokładnie składało się na rozwiązanie, ponieważ nie jestem osobą, która go wykonała i / lub nadzorowała. Przypuszczam jednak (biorąc pod uwagę moje późniejsze doświadczenia), że składały się na niego konfiguracja plików *Apache2* takich jak: `/apache2/ports.conf`, `/apache2/sites-available/000-default.conf` oraz `/apache2/sites-available/default-ssl.conf`, oraz odpowiednie ustawienia w panelu użytkownika usługi hostingowej.
+Kolejnym krokiem było skojarzenie domeny z `<numerem IP serwera>` i `<portu na serwerze>`. Nie wiem co dokładnie składało się na rozwiązanie, ponieważ nie jestem osobą, która go wykonała i / lub nadzorowała. Przypuszczam jednak (biorąc pod uwagę moje późniejsze doświadczenia), że składały się na niego konfiguracja plików *Apache2* takich jak: `/etc/apache2/ports.conf`, `/etc/apache2/sites-available/000-default.conf` oraz `/etc/apache2/sites-available/default-ssl.conf`, oraz odpowiednie ustawienia w panelu użytkownika usługi hostingowej.
 
-Następnie uzyskanie samego certyfikatu nie stanowiło już problemu. Użylismy https://certbot.eff.org/lets-encrypt/ubuntuxenial-apache[instrukcji]. W pliku '/apache2/sites-available/default-ssl.conf' utworzone zostały deklaracje: `SSLCertificateFile`, `SSLCertificateKeyFile` oraz `Include`, a w odpowiedniej lokalizacji dodane zostały klucz prywatny oraz publiczny naszego certyfikatu. Nasz serwer stał się https://www.ssllabs.com/ssltest/analyze.html?d=jenkins-nasz-pan.pl[certyfikowany].
+Następnie uzyskanie samego certyfikatu nie stanowiło już problemu. Użylismy https://certbot.eff.org/lets-encrypt/ubuntuxenial-apache[instrukcji]. W pliku 'default-ssl.conf' utworzone zostały deklaracje: `SSLCertificateFile`, `SSLCertificateKeyFile` oraz `Include`, a w odpowiedniej lokalizacji dodane zostały klucz prywatny oraz publiczny naszego certyfikatu. Nasz serwer stał się https://www.ssllabs.com/ssltest/analyze.html?d=jenkins-nasz-pan.pl[certyfikowany].
 
 === Co to?
 
@@ -32,10 +33,35 @@ Mianowicie czym są:
 
 == Kontekst SonarQube
 
+=== Problem
+
+Główna stron naszego serwera został *Jenkins*. Na tym etapie problemem był zewnętrzny dostęp do *SonarQube*. Posiadaliśmy tak owy bezpośrednio w GUI serwera pod adresem `http://localhost:9000`.
+
+Sednem problemu była niewłaściwa konfiguracja w pliku `/opt/sonarqube/conf/sonar.properties`.
+
+=== Rozwiązanie
+
+Rozwiązaniem pierwszego problemu była edycja pliku `sonar.properties`. Zmieniłem wartość `sonar.web.host=` z `127.0.0.1` (`localhost`) na IP serwera `80.211.241.126`. Zaktualizowałem też wpis `sonar.web.context=` o ścieżkę do zasobów w formie `/sonar` tak by *SonarQube* był dostępny pod zasobem domeny `/sonar`. Wymagane to było dlatego, że jak już wspomniałem, na głównej stronie domeny http://jenkins-nasz-pan.pl znajdował się już *Jenkins* i brak nadania kontekstu dla Sonara powodował konflikty.
+
 == Proxy
+
+=== Problem
+
+=== Rozwiązanie
 
 == Baza danych dla SonarQube
 
 == Ustawienia Jenkinsa i SonarQube
 
+== Aktualizacja oprograsmowania
+
+== Wydajność
+
 == Co dalej?
+
+* rurociąg (pipeline) dla projektów w Jenkinsie (spięcie kilku projektów / gałęzi w jeden ciąg z testami jednostkowymi, integracyjnymi, bramkami jakościowymi *SonarQube*, oczekiwaniem na recenzje - czyli pełne CI / CD)
+* nadanie kontekstu *Jenkinsowi* tak by nie był on na głównej stronie naszej domeny, ale pod zasobem,
+* konta użytkowników w *Jenkinsie* i macierz uprawnień,
+* przemyślenie bramek jakościowych i ich lepsza konfiguracja w *SonarQube*,
+* podpięcie testów wydajnościowych do rurociągu / jako nowy projekt w *Jenkinsie* (możliwe, że wykonywanych z użyciem narzędzia *Gatling*),
+* wystawienie naszej aplikacji *Robot* na głównej stronie domeny.
