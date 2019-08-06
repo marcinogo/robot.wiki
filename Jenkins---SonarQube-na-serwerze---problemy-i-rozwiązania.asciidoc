@@ -35,13 +35,13 @@ Mianowicie czym są:
 
 === Problem
 
-Główna stroną naszego serwera został *Jenkins*. Na tym etapie problemem był zewnętrzny dostęp do *SonarQube*. Posiadaliśmy takowy bezpośrednio w GUI serwera pod adresem `http://localhost:9000`.
+Główna stroną naszego serwera został *Jenkins*. Na tym etapie problemem był brak zewnętrznego dostępu (z dowolnego klienta pod adresem `http://<IP serwera:port>`) do *SonarQube*. Posiadaliśmy takowy tylko poprzez GUI (dostępnym w panelu klienta https://www.arubacloud.pl/[ArubaCloud]) serwera pod adresem `http://localhost:9000`.
 
 Sednem problemu była niewłaściwa konfiguracja w pliku `/opt/sonarqube/conf/sonar.properties`.
 
 === Rozwiązanie
 
-Rozwiązaniem pierwszego problemu była edycja pliku `sonar.properties`. Zmieniłem wartość `sonar.web.host=` z `127.0.0.1` (`localhost`) na IP serwera `80.211.241.126`. Zaktualizowałem też wpis `sonar.web.context=` o ścieżkę do zasobów w formie `/sonar` tak by *SonarQube* był dostępny pod zasobem domeny `/sonar`. Wymagane to było dlatego, że jak już wspomniałem, na głównej stronie domeny http://jenkins-nasz-pan.pl znajdował się już *Jenkins* i brak nadania kontekstu dla Sonara powodował konflikty.
+Rozwiązaniem pierwszego problemu była edycja pliku `sonar.properties`. Zmieniłem wartość `sonar.web.host=` z `127.0.0.1` (`localhost`) na IP serwera `80.211.241.126`. Zaktualizowałem też wpis `sonar.web.context=` o ścieżkę do zasobów w formie `/sonar` tak by *SonarQube* był dostępny pod zasobem domeny `/sonar`. Wymagane to było dlatego, że jak już wspomniałem, na głównej stronie domeny http://jenkins-nasz-pan.pl znajdował się już *Jenkins* i brak nadania kontekstu dla *Sonara* powodował konflikty.
 
 == Proxy
 
