@@ -66,11 +66,11 @@ Możliwe, że edycja tych dwóch plików nie jest potrzeba w przypadku konfigura
 
 === Problem
 
-Na tym etapie możliwe było łączenie się z *Jenkinsem* pod adresem https://jenkins-nasz-pan.pl. Udało się również jednokrotnie połączyć z *SonarQube* pod adresem https://jenkins-nasz-pan.pl/sonar. Niestety przy kolejnych próbach w logach *SonarQube* (`web.logs`) zaczął pojawiać się błąd `Error Connecting to database FATAL : no pg_hba.conf entry for host"x.x.x.x", user"xxx", database"xxx", SSL off`. Błąd ten pojawiał się już wcześniej przy konfiguracji *Sonara* (na `localhost:9000`) wykorzystującego na swoje potrzeby zewnętrzną bazę danych *Heroku Postgres*. Poprzednie rozwiązania (https://dba.stackexchange.com/questions/83984/connect-to-postgresql-server-fatal-no-pg-hba-conf-entry-for-host oraz https://stackoverflow.com/questions/17377118/heroku-database-connection-properties) nie przyniosły oczekiwanego skutku.
+Na tym etapie możliwe było łączenie się z *Jenkinsem* pod adresem https://jenkins-nasz-pan.pl. Udało się również jednokrotnie połączyć z *SonarQube* pod adresem https://jenkins-nasz-pan.pl/sonar. Niestety przy kolejnych próbach w logach *SonarQube* (`web.log`) zaczął pojawiać się błąd `Error Connecting to database FATAL : no pg_hba.conf entry for host"x.x.x.x", user"xxx", database"xxx", SSL off`. Błąd ten pojawiał się już wcześniej przy konfiguracji *Sonara* (na `localhost:9000`) wykorzystującego na swoje potrzeby zewnętrzną bazę danych *Heroku Postgres*. Poprzednie rozwiązania (https://dba.stackexchange.com/questions/83984/connect-to-postgresql-server-fatal-no-pg-hba-conf-entry-for-host oraz https://stackoverflow.com/questions/17377118/heroku-database-connection-properties) nie przyniosły oczekiwanego skutku.
 
 === Rozwiązanie
 
-Problem ten rozwiązaliśmy, przenosząc bazę danych *PostgreSQL* na serwerze *https://www.arubacloud.pl/[ArubaCloud]*. Wymagała ona dodatkowej konfiguracji opisanej https://stackoverflow.com/questions/17443379/psql-fatal-peer-authentication-failed-for-user-dev[tu] oraz uruchomienia jako serwisu za pomocą komendy `sudo systemctl start postgresql`. W pliku `sonar.properties` zmieniono dane logowania oraz url bazy danych odpowiednio w: `sonar.jdbc.username=`, `sonar.jdbc.password=` oraz `sonar.jdbc.url`.
+Problem ten rozwiązaliśmy, przenosząc bazę danych *PostgreSQL* na serwerze *https://www.arubacloud.pl/[ArubaCloud]*. Wymagała ona dodatkowej konfiguracji opisanej https://stackoverflow.com/questions/17443379/psql-fatal-peer-authentication-failed-for-user-dev[tu] oraz uruchomienia jako serwisu za pomocą komendy `sudo systemctl start postgresql`. W pliku `sonar.properties` zmieniono dane logowania oraz url bazy danych odpowiednio w: `sonar.jdbc.username=`, `sonar.jdbc.password=` oraz `sonar.jdbc.url=`.
 
 == Ustawienia Jenkinsa i SonarQube
 
@@ -82,10 +82,18 @@ Problem ten rozwiązaliśmy, przenosząc bazę danych *PostgreSQL* na serwerze *
 
 === Problem
 
-https://stackoverflow.com/questions/42300463/elasticsearch-bootstrap-checks-failing
+Na tym etapie wszystko już działało (miejscami z małą wydajnością, ale jednak). Problemem były jednak stare wersje *Jenkinsa* i *SonarQube*. *Jenkins* w używanej przez nas wersji (_2.176.1_) miał lukę bezpieczeństwa i alarmował o wymaganej aktualizacji do wersji _2.176.2_. *SonarQube* był zainstalowany w starej wersji LTS (_6.7.7_),a nie najnowszej (_7.9.1 LTS_). Należało to zmienić.
 
 === Rozwiązanie
 
+W przypadku aktualizacji *Jenkinsa* obyło się bez komplikacji. Wymagane było tylko podążenie za https://www.thegeekstuff.com/2016/06/upgrade-jenkins-and-plugins/[instrukcją dla instalacji z archiwum `war`] (przy oczywistej zmianie wersji na wymaganą przez nas w komendzie `wget` (`wget http://updates.jenkins-ci.org/download/war/2.176.2/jenkins.war`).
+
+Niestety problemy pojawiły się przy aktualizacji *SonarQube*. Pomiędzy opisanymi wcześniej wersjami wzrosły minimalne wymagania serwisu. Instalacja została wykonana z pomocą https://www.howtoforge.com/tutorial/how-to-install-sonarqube-on-ubuntu-1804/[instrukcji (sekcje: _Install and Configure SonarQube_ oraz _Create Systemd Service file for SonarQube_] przy oczywistych poprawkach komendy `wget`. Przy próbie uruchomienia *SonarQube* w logach (`sonar.log`) pojawiły się następujące wpis: `ERROR: bootstrap checks failed [1]max file descriptors [4096] for elasticsearch process is too low, increase to at least [65536]
+[2]max virtual memory areas vm.max_map_count [65530] is too low, increase to at least [262144]`, a sam serwis był w stanie ciągłego restartu.
+
+Drugi z wymienionych błędów udało się wyeliminować poprzez stosowną radę ze https://stackoverflow.com/questions/42300463/elasticsearch-bootstrap-checks-failing[StackOverflow]. Niestety pierwszy wymieniony występował nadal mimo użycia rady z tego samego źródła. Z pomocą przyszła oficjalna https://docs.sonarqube.org/latest/requirements/requirements/[dokumentacja] (sekcja _Platform notes#Linux_ - dodanie wpisów w `/etc/systemd/system/sonar.service` w postaci: `LimitNOFILE=65536` oraz `LimitNPROC=4096`).
+
+Zaktualizowane wersje *Jenkinsa* i *SonarQube* zostały uruchomione i działały.
 
 == Wydajność
 
