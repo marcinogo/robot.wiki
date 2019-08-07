@@ -72,6 +72,8 @@ Na tym etapie możliwe było łączenie się z *Jenkinsem* pod adresem https://j
 
 Problem ten rozwiązaliśmy, przenosząc bazę danych *PostgreSQL* na serwerze *https://www.arubacloud.pl/[ArubaCloud]*. Wymagała ona dodatkowej konfiguracji opisanej https://stackoverflow.com/questions/17443379/psql-fatal-peer-authentication-failed-for-user-dev[tu] oraz uruchomienia jako serwisu za pomocą komendy `sudo systemctl start postgresql`. W pliku `sonar.properties` zmieniono dane logowania oraz url bazy danych odpowiednio w: `sonar.jdbc.username=`, `sonar.jdbc.password=` oraz `sonar.jdbc.url=`.
 
+Dlaczego zmiana serwera bazy danych, a nie edycja plików konfiguracyjnych na *Heroku*? Niestety nie mieliśmy do nich dostępu i nie znaleźliśmy sposobu na ich edycję.
+
 == Ustawienia Jenkinsa i SonarQube
 
 === Problem
