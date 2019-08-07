@@ -6,7 +6,8 @@ WARNING: Poniższy opis jest rozwiązaniem *naszych* problemów. Możliwe jest, 
 
 * serwer *https://www.arubacloud.pl/[ArubaCloud]* (_medium_),
 * *https://jenkins.io/[Jenkins]* zainstalowany na serwerze i działający na porcie `8080`
-* *https://www.sonarqube.org/[SonarQube]* zainstalowany na serwierze i działający na porcie `9000`.
+* *https://www.sonarqube.org/[SonarQube]* zainstalowany na serwierze i działający na porcie `9000`,
+* baza dannych *https://elements.heroku.com/addons/heroku-postgresql[Heroku Postgres]* (_Hobby Dev_). 
 
 == Certyfikacja SSL / TSL serwera
 
@@ -57,13 +58,14 @@ Po rozwiązaniu poprzednich problemów pojawił się kolejny. Mimo tego, że htt
 
 === Rozwiązanie
 
-Rozwiązaniem problemu była odpowiednia konfiguracja https://www.digitalocean.com/community/questions/how-to-enable-ssl-for-both-jenkins-and-sonarqube-running-on-the-same-server[`proxy`] w pliku konfiguracyjnym *Apache2* `/etc/apache2/mods-enabled/proxy.conf`. Została ona wzbogacona o informacje o właścicielu serwera, jak pokazano to w https://docs.sonarqube.org/latest/setup/operate-server/[dokumentacji (sekcja _Using an Apache Proxy_)] do *SonarQube*. Dodatkowo w pliku `000-default.conf` zdefiniowane zostało stałe przekierowanie z portu https://serverfault.com/questions/769724/redirect-one-vhost-to-another-vhost-with-ssl-in-apache[`80`] (tylko deklaracja dla `<VirtualHost *:80>`. Deklaracja ta zostałą zasadniczo wykonana już na etapie xref:anchor-1[łączenia naszego serwera z domeną]. W pliku `default-ssl.conf` wzbogaciłem definicję `<VirtualHost *:443>` o odpowiadająca konfigurację ze wspomnianego wcześniej `proxy.conf`.
+Rozwiązaniem problemu była odpowiednia konfiguracja https://www.digitalocean.com/community/questions/how-to-enable-ssl-for-both-jenkins-and-sonarqube-running-on-the-same-server[`proxy`] w pliku konfiguracyjnym *Apache2* `/etc/apache2/mods-enabled/proxy.conf`. Została ona wzbogacona o informacje o właścicielu serwera (`ServerAdmin`), jak pokazano to w https://docs.sonarqube.org/latest/setup/operate-server/[dokumentacji (sekcja _Using an Apache Proxy_)] do *SonarQube*. Dodatkowo w pliku `000-default.conf` zdefiniowane zostało stałe przekierowanie z portu https://serverfault.com/questions/769724/redirect-one-vhost-to-another-vhost-with-ssl-in-apache[`80`] (tylko deklaracja dla `<VirtualHost *:80>`. Deklaracja ta zostałą zasadniczo wykonana już na etapie xref:anchor-1[łączenia naszego serwera z domeną]. W pliku `default-ssl.conf` wzbogaciłem definicję `<VirtualHost *:443>` o odpowiadająca konfigurację ze wspomnianego wcześniej `proxy.conf`.
 
 Możliwe, że edycja tych dwóch plików nie jest potrzeba w przypadku konfiguracji pliku `proxy.conf` i można ją pominąć.
 
 == Baza danych dla SonarQube
 
 === Problem
+Na tym etapie możliwe było łączenie się z *Jenkinsem* pod adresem https://jenkins-nasz-pan.pl. Udało się również jednokrotnie połączyć z *SonarQube* pod adresem https://jenkins-nasz-pan.pl/sonar. Niestety przy kolejnych próbach w logach *SonarQube* (`web.logs`) zaczoł pojawiać się błąd `Error Connecting to database FATAL : no pg_hba.conf entry for host"x.x.x.x", user"xxx", database"xxx", SSL off`. Błąd ten pojawiał się już wcześniej przy konfiguracji *Sonara* (na `localhost:9000`) wykorzystującego na swoje potrzeby zewnętrzną bazę danych *Heroku Postgres*. Poprzednie rozwiązania (https://dba.stackexchange.com/questions/83984/connect-to-postgresql-server-fatal-no-pg-hba-conf-entry-for-host oraz https://stackoverflow.com/questions/17377118/heroku-database-connection-properties) nie przyniosły oczekiwanego skutku.
 
 === Rozwiązanie
 
