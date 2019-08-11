@@ -26,7 +26,7 @@ Rozwiązaniem problemu pierwszego była instalacja serwera HTTP w postaci https:
 
 Naszą domeną został http://jenkins-nasz-pan.pl.
 
-[[anchor-1]]Kolejnym krokiem było skojarzenie domeny z `<numerem IP serwera>` i `<portu na serwerze>`. Nie wiem co dokładnie składało się na rozwiązanie, ponieważ nie jestem osobą, która go wykonała i / lub nadzorowała. Przypuszczam jednak (biorąc pod uwagę moje późniejsze doświadczenia), że składały się na niego konfiguracja plików *Apache2* takich jak: `/etc/apache2/ports.conf`, `/etc/apache2/sites-available/000-default.conf` oraz `/etc/apache2/sites-available/default-ssl.conf`, oraz odpowiednie ustawienia w panelu użytkownika usługi hostingowej.
+[[anchor-1]]Kolejnym krokiem było skojarzenie domeny z `<numerem IP serwera>` i `<portu na serwerze>`. Nie wiem, co dokładnie składało się na rozwiązanie, ponieważ nie jestem osobą, która go wykonała i / lub nadzorowała. Przypuszczam jednak (biorąc pod uwagę moje późniejsze doświadczenia), że składały się na niego konfiguracja plików *Apache2* takich jak: `/etc/apache2/ports.conf`, `/etc/apache2/sites-available/000-default.conf` oraz `/etc/apache2/sites-available/default-ssl.conf`, oraz odpowiednie ustawienia w panelu użytkownika usługi hostingowej.
 
 Następnie uzyskanie samego certyfikatu nie stanowiło już problemu. Użylismy https://certbot.eff.org/lets-encrypt/ubuntuxenial-apache[instrukcji]. W pliku 'default-ssl.conf' w deklaraci `<VirtualHost *:443>` dodane zostały deklaracje: `SSLCertificateFile`, `SSLCertificateKeyFile` oraz `Include`, a w odpowiedniej lokalizacji dodane zostały klucz prywatny oraz publiczny naszego certyfikatu. Nasz serwer stał się https://www.ssllabs.com/ssltest/analyze.html?d=jenkins-nasz-pan.pl[certyfikowany].
 
@@ -56,6 +56,7 @@ Na tym etapie do wyjąktów (_allow_) zapory (_firewall_) serwera dodane został
 == Proxy
 
 === Problem
+
 Po rozwiązaniu poprzednich problemów pojawił się kolejny. Mimo tego, że https://jenkins-nasz-pan.pl było certyfikowane, nie można było tego samego powiedzieć o http://jenkins-nasz-pan.pl/sonar. Zasób, pod którym znajdował się *SonarQube* nie posiadał certyfikatu SSL i próba użycia protokołu `HTTPS` by się z nim połączyć, kończyła się kodem odpowiedzi `503 Service Unavailable`.
 
 === Rozwiązanie
@@ -74,7 +75,7 @@ Na tym etapie możliwe było łączenie się z *Jenkinsem* pod adresem https://j
 
 === Rozwiązanie
 
-Prawdopodobną przyczyną problemy było zablokowanie połączenia między bazą na *Heroku*, a serwisem *SonarQube* stojącym na *https://www.arubacloud.pl/[ArubaCloud]*. Problem ten rozwiązaliśmy, przenosząc bazę danych *PostgreSQL* na serwer *ArubaCloud*. Wymagała ona dodatkowej konfiguracji opisanej https://stackoverflow.com/questions/17443379/psql-fatal-peer-authentication-failed-for-user-dev[tu] oraz uruchomienia jako serwisu za pomocą komendy `sudo systemctl start postgresql`. W pliku `sonar.properties` zmieniono dane logowania oraz url bazy danych odpowiednio w: `sonar.jdbc.username=`, `sonar.jdbc.password=` oraz `sonar.jdbc.url=`.
+Prawdopodobną przyczyną problemy było zablokowanie połączenia między bazą na *Heroku* a serwisem *SonarQube* stojącym na *https://www.arubacloud.pl/[ArubaCloud]*. Problem ten rozwiązaliśmy, przenosząc bazę danych *PostgreSQL* na serwer *ArubaCloud*. Wymagała ona dodatkowej konfiguracji opisanej https://stackoverflow.com/questions/17443379/psql-fatal-peer-authentication-failed-for-user-dev[tu] oraz uruchomienia jako serwisu za pomocą komendy `sudo systemctl start postgresql`. W pliku `sonar.properties` zmieniono dane logowania oraz url bazy danych odpowiednio w: `sonar.jdbc.username=`, `sonar.jdbc.password=` oraz `sonar.jdbc.url=`.
 
 Dlaczego zmiana serwera bazy danych, a nie edycja plików konfiguracyjnych na *Heroku*? Niestety nie mieliśmy do nich dostępu i nie znaleźliśmy sposobu na ich edycję.
 
@@ -82,7 +83,7 @@ Dlaczego zmiana serwera bazy danych, a nie edycja plików konfiguracyjnych na *H
 
 === Problem
 
-Kolejnym problem przed, którym stanęliśmy było odpowiednie ustawienie *Jenkinsa* (autoryzacje, utworzenie projektów, uruchamiana przez https://help.github.com/en/articles/adding-a-file-to-a-repository-using-the-command-line[migawką na *GitHub*]) oraz *SonarQube* (projekt, autoryzacja, bramka jakościowa).
+Kolejnym problem, który napotkaliśmy, było odpowiednie ustawienie *Jenkinsa* (autoryzacje, utworzenie projektów, uruchamiana przez https://help.github.com/en/articles/adding-a-file-to-a-repository-using-the-command-line[migawką na *GitHub*]) oraz *SonarQube* (projekt, autoryzacja, bramka jakościowa).
 
 === Rozwiązanie
 
