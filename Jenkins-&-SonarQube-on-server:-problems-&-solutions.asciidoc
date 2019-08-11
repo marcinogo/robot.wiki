@@ -140,7 +140,7 @@ Zwiększyliśmy plan serwera z *Medium - 24,99 PLN + VAT / miesiąc* na *Large -
 * 80 GB SSD Storage,
 * 12 TB/miesiąc transferu danych.
 
-Jak na razie problemy opisane wcześniej nie powróciły.
+Jak na razie problemy opisane wcześniej nie powróciły. Należy pamiętać, że w przyszłości *ArubaCloud* nie umożliwia zmniejszenia wykupionego planu, a tylko przedłużenie aktualnego (lub zwiększenie do go następnego poziomu).
 
 == Co dalej?
 
