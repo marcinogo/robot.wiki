@@ -92,7 +92,7 @@ Poniżej znajdują się materiały na których bazują nasze ustawienia w *Jenki
 * https://dzone.com/articles/how-to-integrate-your-github-repository-to-your-je[uruchamiania projektu *Jenkinsa* przez migawkę],
 * https://medium.com/@amitvermaa93/jenkins-sonarqube-integration-129f5c49c4ca[utworzenie projektu w *Jenkinsie* uruchamiającego analizę *SonarQube*],
 * https://medium.com/@tarunprakash/quality-gates-a-must-have-thing-for-the-code-analysis-process-75b33d6b49dc[branie pod uwagę _bramki jakościowej_ *SonarQube* przy wyniku powodzenia budowania projektu *Jenkinsa*] oraz https://dzone.com/articles/building-a-continuous-delivery-pipeline-using-jenk[lepiej opisana konfiguracja wtyczki],
-* https://dzone.com/articles/building-a-continuous-delivery-pipeline-using-jenk[utworzenie paczki _war_ i rozmieszczenie jej na serwerze produkcyjnym (_CD_)].
+* https://dzone.com/articles/building-a-continuous-delivery-pipeline-using-jenk[spakowanie projektu do archiwum _war_ i rozmieszczenie go na serwerze produkcyjnym (_CD_)].
 
 ////
 TODO: *SonarQube* utworzenie projektu - link, konfiguracja bramki jakościowej - link, o co chodzi z `sonar-jenkins.properties` - opis i link
