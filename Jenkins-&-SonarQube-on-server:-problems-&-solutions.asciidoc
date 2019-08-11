@@ -95,6 +95,8 @@ Poniżej znajdują się materiały, na których bazują nasze ustawienia w *Jenk
 * https://medium.com/@tarunprakash/quality-gates-a-must-have-thing-for-the-code-analysis-process-75b33d6b49dc[branie pod uwagę _bramki jakościowej_ *SonarQube* przy wyniku powodzenia budowania projektu *Jenkinsa*] oraz https://dzone.com/articles/building-a-continuous-delivery-pipeline-using-jenk[lepiej opisana konfiguracja wtyczki],
 * https://dzone.com/articles/building-a-continuous-delivery-pipeline-using-jenk[spakowanie projektu do archiwum _war_ i rozmieszczenie go na serwerze produkcyjnym (_CD_)].
 
+Dodatkowo w pliku `/etc/default/jenkins` dodałem wpis `HTTP_HOST=80.211.241.126` oraz zmieniłem `JENKINS_ARGS=` na `JENKINS_ARGS="--webroot=/var/cache/$NAME/war --httpPort=$HTTP_PORT --httpListenAddress=$HTTP_HOST"`.
+
 W przypadku *SonarQube* niezbędna było utworzenie https://docs.sonarqube.org/latest/project-administration/project-existence/[projektu], https://docs.sonarqube.org/latest/user-guide/quality-gates/[utworzenie bramki jakościowej] oraz konfiguracja *SonarScanner*. 
 
 Ostatni krok został wykonany za pomocą https://docs.sonarqube.org/latest/analysis/scan/sonarscanner/[instrukcji], http://palashray.com/comprehensive-guide-for-sonarqube-with-quality-gate-for-jenkins/[artykułu] oraz https://docs.sonarqube.org/latest/analysis/analysis-parameters/[listy parametrów konfiguracyjnych]. Dodatkowo w *Jenkinsowym* projekcie korzystającym z *SonarQube* została wskazana lokalizacja naszego pliku konfiguracyjnego, czyli `sonra-jenkins.properties`.
