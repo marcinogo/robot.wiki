@@ -1,13 +1,15 @@
+= Integracja Jenkinsa i SonarQube stojących na zewnętrznym serwerze: problemy i rozwiązania
+
 == Z czym mamy do czynienia?
 
-WARNING: Poniższy opis jest rozwiązaniem *naszych* problemów. Możliwe jest, że w wielu miejscach w konfiguracji popełniono błędy lub otworzono luki bezpieczeństwa. Używasz na własną odpowiewdzialność.
+WARNING: Poniższy opis jest rozwiązaniem *naszych* problemów. Możliwe jest, że w wielu miejscach w konfiguracji popełniono błędy lub otworzono luki bezpieczeństwa. Używasz na własną odpowiedzialność.
 
 == Stan początkowy
 
 * serwer *https://www.arubacloud.pl/[ArubaCloud]* (_medium_),
 * *https://jenkins.io/[Jenkins]* zainstalowany na serwerze i działający na porcie `8080`
-* *https://www.sonarqube.org/[SonarQube]* zainstalowany na serwierze i działający na porcie `9000`,
-* baza dannych *https://elements.heroku.com/addons/heroku-postgresql[Heroku Postgres]* (_Hobby Dev_). 
+* *https://www.sonarqube.org/[SonarQube]* zainstalowany na serwerze i działający na porcie `9000`,
+* baza danych *https://elements.heroku.com/addons/heroku-postgresql[Heroku Postgres]* (_Hobby Dev_). 
 
 == Certyfikacja SSL / TSL serwera
 
@@ -81,6 +83,10 @@ Dlaczego zmiana serwera bazy danych, a nie edycja plików konfiguracyjnych na *H
 === Problem
 
 === Rozwiązanie
+
+https://dzone.com/articles/how-to-integrate-your-github-repository-to-your-je
+https://medium.com/@amitvermaa93/jenkins-sonarqube-integration-129f5c49c4ca
+https://www.linkedin.com/pulse/enforce-quality-gates-using-sonarqube-jenkins-tarun-prakash/
 
 == Aktualizacja oprogramowania
 
