@@ -7,7 +7,7 @@ WARNING: Poniższy opis jest rozwiązaniem *naszych* problemów. Możliwe jest, 
 == Stan początkowy
 
 * serwer *https://www.arubacloud.pl/[ArubaCloud]* (_medium_),
-* *https://jenkins.io/[Jenkins]* zainstalowany na serwerze i działający na porcie `8080`
+* *https://jenkins.io/[Jenkins]* zainstalowany na serwerze i działający na porcie `8080`,
 * *https://www.sonarqube.org/[SonarQube]* zainstalowany na serwerze i działający na porcie `9000`,
 * baza danych *https://elements.heroku.com/addons/heroku-postgresql[Heroku Postgres]* (_Hobby Dev_). 
 
