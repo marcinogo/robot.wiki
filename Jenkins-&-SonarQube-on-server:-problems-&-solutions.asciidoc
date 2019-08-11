@@ -86,22 +86,26 @@ Kolejnym problem przed, którym stanęliśmy było odpowiednie ustawienie *Jenki
 
 === Rozwiązanie
 
-Generalnie odpowiedzią na to po stronie *Jenkinsa* jest zaciągnięcie odpowiedniej wtyczki oraz jej konfiguracja. 
-Poniżej znajdują się materiały na których bazują nasze ustawienia w *Jenkinsie*:
+Odpowiedzią na to po stronie *Jenkinsa* jest zaciągnięcie odpowiedniej wtyczki oraz jej konfiguracja. 
+Poniżej znajdują się materiały, na których bazują nasze ustawienia w *Jenkinsie*:
 
 * https://dzone.com/articles/how-to-integrate-your-github-repository-to-your-je[uruchamiania projektu *Jenkinsa* przez migawkę],
 * https://medium.com/@amitvermaa93/jenkins-sonarqube-integration-129f5c49c4ca[utworzenie projektu w *Jenkinsie* uruchamiającego analizę *SonarQube*],
 * https://medium.com/@tarunprakash/quality-gates-a-must-have-thing-for-the-code-analysis-process-75b33d6b49dc[branie pod uwagę _bramki jakościowej_ *SonarQube* przy wyniku powodzenia budowania projektu *Jenkinsa*] oraz https://dzone.com/articles/building-a-continuous-delivery-pipeline-using-jenk[lepiej opisana konfiguracja wtyczki],
 * https://dzone.com/articles/building-a-continuous-delivery-pipeline-using-jenk[spakowanie projektu do archiwum _war_ i rozmieszczenie go na serwerze produkcyjnym (_CD_)].
 
-////
-TODO: *SonarQube* utworzenie projektu - link, konfiguracja bramki jakościowej - link, o co chodzi z `sonar-jenkins.properties` - opis i link
-//// 
+W przypadku *SonarQube* niezbędna było utworzenie https://docs.sonarqube.org/latest/project-administration/project-existence/[projektu], https://docs.sonarqube.org/latest/user-guide/quality-gates/[utworzenie bramki jakościowej] oraz konfiguracja *SonarScanner*. 
+
+Ostatni krok został wykonany za pomocą https://docs.sonarqube.org/latest/analysis/scan/sonarscanner/[instrukcji], http://palashray.com/comprehensive-guide-for-sonarqube-with-quality-gate-for-jenkins/[artykułu] oraz https://docs.sonarqube.org/latest/analysis/analysis-parameters/[listy parametrów konfiguracyjnych]. Dodatkowo w *Jenkinsowym* projekcie korzystającym z *SonarQube* została wskazana lokalizacja naszego pliku konfiguracyjnego, czyli `sonra-jenkins.properties`.
+
+*SonarQube* może być rozbudowany o dodatkowe narzędzia analitycznie poprzez wtyczki. Jak na razie nie korzystaliśmy z tej możliwości.
 
 Dodatkowe opisy znajdują się w kwitach do tego projektu:
 
 * https://github.com/marcinogo/robot/issues/9#issuecomment-514153653[Isssue #9 punkt _5_ i dalsze],
-* https://github.com/marcinogo/robot/issues/12[Isssue #12].
+* https://github.com/marcinogo/robot/issues/12[Isssue #12],
+
+oraz https://linuxhandbook.com/ci-with-gitlab-jenkins-and-sonarqube/[tu].
 
 == Aktualizacja oprogramowania
 
