@@ -118,7 +118,11 @@ Niestety problemy pojawiły się przy aktualizacji *SonarQube*. Pomiędzy opisan
 
 Drugi z wymienionych błędów udało się wyeliminować poprzez stosowną radę ze https://stackoverflow.com/questions/42300463/elasticsearch-bootstrap-checks-failing[StackOverflow]. Niestety pierwszy występował nadal mimo użycia rady z tej samej strony. Z pomocą przyszła oficjalna https://docs.sonarqube.org/latest/requirements/requirements/[dokumentacja] (sekcja _Platform notes#Linux_ - dodanie wpisów w `/etc/systemd/system/sonar.service` w postaci: `LimitNOFILE=65536` oraz `LimitNPROC=4096`).
 
-Zaktualizowane wersje *Jenkinsa* i *SonarQube* zostały uruchomione i działały.
+Zaktualizowane wersje *Jenkinsa* i *SonarQube* zostały uruchomione i działały. 
+
+Dlaczego *Jenkins* został zainstalowany w ten sposób, a nie jako _snap_? *ArubaCloud* domyslnie przychodzi z zainstalowanym *JDK w wersji 11.0.3 od Oracle*. Nie jest to najnowsza wersja i przy próbie `sudo apt-get update && sudo apt-get upgrade` oraz `sudo install jenkins` proces był blokowany z powodu braku plików instalacyjnych _JDK 11.0.4_ w odpowiedniej lokalizacji. Odpowiedzią na to była instalacja *open JDK 11.0.4*, ustawienie go jako domyślnego oraz ręczne usunięcie każdego pliku i lokalizacji związanej z _JDK_ od *Oracle* za pomocą `sudo rm -r` (metody automatyczne były blokowane tak samo, jak wcześniej wspomniane `sudo install jenkins`).
+
+Drugim problemem była również błędna konfiguracja pliku `locale` serwera. Rozwiązane to zostało z pomocą https://linoxide.com/linux-how-to/fix-error-locale-cannot-set-lc_all-to-default-locale-no-such-file-or-directory/[instrukcji] oraz ręczną edycją pliku wraz z dodaniem wpisu `LC_ALL=en_US.UTF-8` (bez tego przy każdym restarcie serwera `locale` znowu wracało do błędnej konfiguracji).
 
 == Wydajność
 
