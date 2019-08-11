@@ -90,10 +90,12 @@ Kolejnym problem, który napotkaliśmy, było odpowiednie ustawienie *Jenkinsa* 
 Odpowiedzią na to po stronie *Jenkinsa* jest zaciągnięcie odpowiedniej wtyczki oraz jej konfiguracja. 
 Poniżej znajdują się materiały, na których bazują nasze ustawienia w *Jenkinsie*:
 
+* https://tanmaysarkar.com/email-configuration-with-jenkins/[wysyłanie emalii przez *Jenkinsa*] oraz https://support.google.com/a/answer/6260879?hl=en[konfiguracja skrzynki *Gmail* dla mniej bezpiecznych aplikacji],
 * https://dzone.com/articles/how-to-integrate-your-github-repository-to-your-je[uruchamiania projektu *Jenkinsa* przez migawkę],
 * https://medium.com/@amitvermaa93/jenkins-sonarqube-integration-129f5c49c4ca[utworzenie projektu w *Jenkinsie* uruchamiającego analizę *SonarQube*],
 * https://medium.com/@tarunprakash/quality-gates-a-must-have-thing-for-the-code-analysis-process-75b33d6b49dc[branie pod uwagę _bramki jakościowej_ *SonarQube* przy wyniku powodzenia budowania projektu *Jenkinsa*] oraz https://dzone.com/articles/building-a-continuous-delivery-pipeline-using-jenk[lepiej opisana konfiguracja wtyczki],
-* https://dzone.com/articles/building-a-continuous-delivery-pipeline-using-jenk[spakowanie projektu do archiwum _war_ i rozmieszczenie go na serwerze produkcyjnym (_CD_)].
+* https://dzone.com/articles/building-a-continuous-delivery-pipeline-using-jenk[spakowanie projektu do archiwum _war_ i rozmieszczenie go na serwerze produkcyjnym (_CD_)],
+* https://wiki.jenkins.io/display/JENKINS/Matrix-based+security[macież uprawnień] oraz https://plugins.jenkins.io/authorize-project[wtyczka podpisująca kto uruchomił budwanie].
 
 Dodatkowo w pliku `/etc/default/jenkins` dodałem wpis `HTTP_HOST=80.211.241.126` oraz zmieniłem `JENKINS_ARGS="--webroot=/var/cache/$NAME/war --httpPort=$HTTP_PORT` na `JENKINS_ARGS="--webroot=/var/cache/$NAME/war --httpPort=$HTTP_PORT --httpListenAddress=$HTTP_HOST"`.
 
