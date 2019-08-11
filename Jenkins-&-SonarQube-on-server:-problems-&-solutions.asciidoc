@@ -35,7 +35,7 @@ Następnie uzyskanie samego certyfikatu nie stanowiło już problemu. Użylismy 
 W kontekście sprawdzenia, czy i jak nasz serwer jest certyfikowany, pojawiły się dwa pytania od klienta technicznego.
 Mianowicie czym są:
 
-* *Signature algorithm: SHA256withRSA* - jak zabezpieczony jest nasz certyfikat SSL / TSL: poprzez asymetryczną parę kluczy https://en.wikipedia.org/wiki/RSA_(cryptosystem)[RSA] kodowanych za pomocą algorytmu https://en.wikipedia.org/wiki/SHA-2[SHA256]
+* *Signature algorithm: SHA256withRSA* - jak zabezpieczony jest nasz certyfikat SSL / TSL: poprzez asymetryczną parę kluczy https://en.wikipedia.org/wiki/RSA_(cryptosystem)[RSA] kodowanych za pomocą algorytmu https://en.wikipedia.org/wiki/SHA-2[SHA256],
 
 * *Key: RSA 2048 bits (e 65537)* - jaka jest https://en.wikipedia.org/wiki/Key_size[długość klucza] RSA oraz https://en.wikipedia.org/wiki/Endianness[kolejnośc bajtów].
 
@@ -88,15 +88,15 @@ Kolejnym problem przed, którym stanęliśmy było odpowiednie ustawienie *Jenki
 
 Generalnie odpowiedzią na to po stronie *Jenkinsa* jest zaciągnięcie odpowiedniej wtyczki oraz jej konfiguracja. Poniżej znajdują się materiały na których bazują nasze ustawienia:
 
-* https://dzone.com/articles/how-to-integrate-your-github-repository-to-your-je[uruchamiania projektu *Jenkinsa* przez migawkę]
-* https://medium.com/@amitvermaa93/jenkins-sonarqube-integration-129f5c49c4ca[utworzenie projektu w *Jenkinsie* uruchamiającego analizę *SonarQube*]
-* https://medium.com/@tarunprakash/quality-gates-a-must-have-thing-for-the-code-analysis-process-75b33d6b49dc[branie pod uwagę _bramki jakościowej_ *SonarQube* przy wyniku powodzenia budowania projektu *Jenkinsa*] oraz https://dzone.com/articles/building-a-continuous-delivery-pipeline-using-jenk[lepiej opisana konfiguracja wtyczki]
-* https://dzone.com/articles/building-a-continuous-delivery-pipeline-using-jenk[utworzenie paczki _war_ i rozmieszczenie jej na serwerze produkcyjnym (_CD_)]
+* https://dzone.com/articles/how-to-integrate-your-github-repository-to-your-je[uruchamiania projektu *Jenkinsa* przez migawkę],
+* https://medium.com/@amitvermaa93/jenkins-sonarqube-integration-129f5c49c4ca[utworzenie projektu w *Jenkinsie* uruchamiającego analizę *SonarQube*],
+* https://medium.com/@tarunprakash/quality-gates-a-must-have-thing-for-the-code-analysis-process-75b33d6b49dc[branie pod uwagę _bramki jakościowej_ *SonarQube* przy wyniku powodzenia budowania projektu *Jenkinsa*] oraz https://dzone.com/articles/building-a-continuous-delivery-pipeline-using-jenk[lepiej opisana konfiguracja wtyczki],
+* https://dzone.com/articles/building-a-continuous-delivery-pipeline-using-jenk[utworzenie paczki _war_ i rozmieszczenie jej na serwerze produkcyjnym (_CD_)].
 
 Dodatkowe opisy znajdują się w kwitach do tego projektu:
 
-* https://github.com/marcinogo/robot/issues/9#issuecomment-514153653[Isssue #9 punkt _5_ i dalsze]
-* https://github.com/marcinogo/robot/issues/12[Isssue #12]
+* https://github.com/marcinogo/robot/issues/9#issuecomment-514153653[Isssue #9 punkt _5_ i dalsze],
+* https://github.com/marcinogo/robot/issues/12[Isssue #12].
 
 == Aktualizacja oprogramowania
 
@@ -121,19 +121,19 @@ Zaktualizowane wersje *Jenkinsa* i *SonarQube* zostały uruchomione i działały
 
 Problemem były długie czasy budowania projektów w *Jenkinsie*, losowe problemy z połączeniem do *SonarQube* (zintegrowanego z projektem *Jenkinsa*) oraz pojawiający się w logach błąd `Error during SonarQube Scanner execution org.sonarsource.scanner.api.internal.ScannerException: Unable to execute SonarQube...` `Caused by: java.lang.IllegalStateException: Fail to parse entry in bootstrap index: <!DOCTYPE html>...`. Przypuszczalnie (nie mam co do tego pewności) było to spowodowane przez małą wydajność naszego serwera CI / CD (https://www.arubacloud.pl/[ArubaCloud]). Miał on następującą specyfikację:
 
-* 1 vCPU
-* 2 GB RAM
-* 40 GB SSD Storage
-* 5 TB/miesiąc transferu danych
+* 1 vCPU,
+* 2 GB RAM,
+* 40 GB SSD Storage,
+* 5 TB/miesiąc transferu danych.
 
 === Rozwiązanie
 
 Zwiększyliśmy plan serwera z *Medium - 24,99 PLN + VAT / miesiąc* na *Large - 49,99 PLN + VAT / miesiąc*. Nowa specyfikacja serwera to:
 
-* 2 vCPU
-* 4 GB RAM
-* 80 GB SSD Storage
-* 12 TB/miesiąc transferu danych
+* 2 vCPU,
+* 4 GB RAM,
+* 80 GB SSD Storage,
+* 12 TB/miesiąc transferu danych.
 
 Jak na razie problemy opisane wcześniej nie powróciły.
 
