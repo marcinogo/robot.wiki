@@ -18,6 +18,8 @@ Możliwe jest zintegowanie https://wiki.jenkins.io/display/JENKINS/Gatling+Plugi
 
 == Do dalszych badań
 
-* użycie Chrome jako innego klienta.
+* użycie Chrome jako innego klienta,
+* odczytywanie raportów,
+* sensowny scenariusz testowy.
 
 == https://gatling.io/docs/current#user-guide[Dokumentacja]
