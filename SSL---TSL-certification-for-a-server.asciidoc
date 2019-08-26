@@ -1,0 +1,31 @@
+= Certyfikacja SSL / TSL serwera
+
+== Problem
+
+Do certyfikowania serwera niezbędne jest otrzymanie certyfikatu dla naszej domeny od CA (Certificate Authority). Nasz wybór padł na darmowy, opensource https://letsencrypt.org/[Let's Encrypt].
+
+Ponieważ mieliśmy dostęp do powłoki serwera, mogliśmy użyć zalecanego przez dokumentację https://certbot.eff.org/[Certbota]. Tu napotkaliśmy dwa pierwsze problemy.
+
+Przy pierwszym podejściu na naszym serwerze (maszyna) nie było zainstalowanego serwera HTTP (oprogramowanie). Dlatego też (co wynikało z naszej niewiedzy) byliśmy zmuszeni walczyć z instrukcją dla https://certbot.eff.org/lets-encrypt/ubuntuxenial-other[innego serwera niż wymienione]. Problemem było brak zainstalowanego serwera HTTP. Drugi problem, który napotkaliśmy to wymóg posiadania domeny, którą można certyfikować. Nie można po prostu uzyskać certyfikatu dla `<numeru IP serwera>` oraz `<portu na serwerze>`.
+
+== Rozwiązanie
+
+. Instalacja serwera HTTP https://httpd.apache.org/[Apache2],
+. [[anchor-1]]Wykupienie domeny usłudze hostingowej https://home.pl/[home.pl],
+. [[anchor-2]]Skojarzenie domeny z `<numerem IP serwera>` i `<portu na serwerze>`,
+. [[anchor-3]]Certyfikacja SSL serwera.
+
+<<anchor-1, Zdecydowaliśmy>> się na hoting https://home.pl/[home.pl] ponieważ koszt za pierwszy rok wynosił tylko 1,23 PLN. Naszą domeną został http://jenkins-nasz-pan.pl. 
+
+<<anchor-2, Skojarzenie domeny>> z `<numerem IP serwera>` i `<portu na serwerze>` wymagało konfiguracja plików *Apache2*: `/etc/apache2/ports.conf`, `/etc/apache2/sites-available/000-default.conf` oraz `/etc/apache2/sites-available/default-ssl.conf`, jak również odpowiednich ustawień w panelu użytkownika usługi hostingowej. 
+
+Do uzyskania <<anchor-3, certyfikatu>> skorzystaliśmy z https://certbot.eff.org/lets-encrypt/ubuntuxenial-apache[instrukcji]. W pliku 'default-ssl.conf' w deklaraci `<VirtualHost *:443>` dodane zostały deklaracje: `SSLCertificateFile`, `SSLCertificateKeyFile` oraz `Include`, a w odpowiedniej lokalizacji dodane zostały klucz prywatny oraz publiczny naszego certyfikatu. Nasz serwer stał się https://www.ssllabs.com/ssltest/analyze.html?d=jenkins-nasz-pan.pl[certyfikowany].
+
+== Glosariusz
+
+W kontekście sprawdzenia, czy i jak nasz serwer jest certyfikowany, pojawiły się dwa pytania od klienta technicznego.
+Mianowicie czym są:
+
+* *Signature algorithm: SHA256withRSA* - jak zabezpieczony jest nasz certyfikat SSL / TSL: poprzez asymetryczną parę kluczy https://en.wikipedia.org/wiki/RSA_(cryptosystem)[RSA] kodowanych za pomocą algorytmu https://en.wikipedia.org/wiki/SHA-2[SHA256],
+
+* *Key: RSA 2048 bits (e 65537)* - jaka jest https://en.wikipedia.org/wiki/Key_size[długość klucza] RSA oraz https://en.wikipedia.org/wiki/Endianness[kolejność bajtów].
