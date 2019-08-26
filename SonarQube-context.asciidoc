@@ -13,4 +13,6 @@ Sednem problemu była niewłaściwa konfiguracja w pliku `/opt/sonarqube/conf/so
 .. Zmiana kontekstu: `sonar.web.context=/sonar` (*SonarQube* staje się dostępny pod zasobem domeny `/sonar`),
 . Na tym etapie do wyjąktów (_allow_) zapory (_firewall_) serwera dodane zostały również porty `8080` i `9000`.
 
-Wymagane to było dlatego, że jak już wspomniałem, na głównej stronie domeny http://jenkins-nasz-pan.pl znajdował się już Jenkins i brak nadania kontekstu dla Sonara powodował konflikty. Porty zostały otwarte, by dopuścić ruch z zewnątrz, spoza sieci lokalnej. Warto zaznaczyć, że otwiera to serwer na ataki. 
+Wymagane to było dlatego, że jak już wspomniałem, na głównej stronie domeny http://jenkins-nasz-pan.pl znajdował się już Jenkins i brak nadania kontekstu dla Sonara powodował konflikty. 
+
+Porty zostały otwarte, by dopuścić ruch z zewnątrz, spoza sieci lokalnej. Warto zaznaczyć, że otwiera to serwer na ataki. 
