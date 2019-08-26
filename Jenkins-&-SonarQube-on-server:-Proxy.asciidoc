@@ -11,6 +11,6 @@ Po rozwiązaniu poprzednich problemów pojawił się kolejny. Mimo tego, że htt
 . Zdefiniowanie w pliku `000-default.conf` stałego przekierowania z portu https://serverfault.com/questions/769724/redirect-one-vhost-to-another-vhost-with-ssl-in-apache[`80`],
 . Zadekralowanie `<VirtualHost *:443>` w pliku `default-ssl.conf`.
 
-Konfiguracja pliku `000-default.conf` zostałą zasadniczo wykonana już na etapie https://github.com/marcinogo/robot/wiki/Jenkins-&-SonarQube-on-server:-SSL-(TSL)-certification-for-a-server[łączenia naszego serwera z domeną]. W pliku `default-ssl.conf` deklaracja `<VirtualHost *:443>` duplikuje wpis z `proxy.conf`.
+Konfiguracja pliku `000-default.conf` zostałą zasadniczo wykonana już na etapie https://github.com/marcinogo/robot/wiki/Jenkins-&-SonarQube-on-server:-SSL-(TSL)-certification-for-a-server#anchor-3[łączenia naszego serwera z domeną]. W pliku `default-ssl.conf` deklaracja `<VirtualHost *:443>` duplikuje wpis z `proxy.conf`.
 
 Możliwe, że edycja `000-default.conf` oraz `default-ssl.conf` nie jest potrzeba, ponieważ duplikują konfiguracje z `proxy.conf`.
