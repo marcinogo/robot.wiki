@@ -1,0 +1,16 @@
+= Proxy
+
+== Problem
+
+Po rozwiązaniu poprzednich problemów pojawił się kolejny. Mimo tego, że https://jenkins-nasz-pan.pl było certyfikowane, nie można było tego samego powiedzieć o http://jenkins-nasz-pan.pl/sonar. Zasób, pod którym znajdował się *SonarQube* nie posiadał certyfikatu SSL i próba użycia protokołu `HTTPS` by się z nim połączyć, kończyła się kodem odpowiedzi `503 Service Unavailable`.
+
+== Rozwiązanie
+
+. Konfiguracja https://www.digitalocean.com/community/questions/how-to-enable-ssl-for-both-jenkins-and-sonarqube-running-on-the-same-server[`proxy`] w pliku konfiguracyjnym *Apache2*: `/etc/apache2/mods-enabled/proxy.conf`,
+. https://docs.sonarqube.org/latest/setup/operate-server/[Dodanie informacje] o właścicielu serwera (`ServerAdmin`),
+. Zdefiniowanie w pliku `000-default.conf` stałego przekierowania z portu https://serverfault.com/questions/769724/redirect-one-vhost-to-another-vhost-with-ssl-in-apache[`80`],
+. Zadekralowanie `<VirtualHost *:443>` w pliku `default-ssl.conf`.
+
+Konfiguracja pliku `000-default.conf` zostałą zasadniczo wykonana już na etapie https://github.com/marcinogo/robot/wiki/Jenkins-&-SonarQube-on-server:-SSL-(TSL)-certification-for-a-server[łączenia naszego serwera z domeną]. W pliku `default-ssl.conf` deklaracja `<VirtualHost *:443>` duplikuje wpis z `proxy.conf`.
+
+Możliwe, że edycja `000-default.conf` oraz `default-ssl.conf` nie jest potrzeba, ponieważ duplikują konfiguracje z `proxy.conf`.
