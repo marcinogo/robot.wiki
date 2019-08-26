@@ -21,9 +21,9 @@ wymagana lepsza nazwa dla sekcji
 . https://github.com/marcinogo/robot/wiki/Jenkins-&-SonarQube-on-server:-SonarQube-context[Kontekst SonarQube]
 . https://github.com/marcinogo/robot/wiki/Jenkins-&-SonarQube-on-server:-Proxy[Proxy]
 . https://github.com/marcinogo/robot/wiki/Jenkins-&-SonarQube-on-server:-database-for-SonarQube[Baza danych dla SonarQube]
-. https://github.com/marcinogo/robot/wiki/Editing-Jenkins-&-SonarQube-on-server:-configuration[Ustawienia Jenkinsa i SonarQube]
+. https://github.com/marcinogo/robot/wiki/Jenkins-&-SonarQube-on-server:-configuration[Ustawienia Jenkinsa i SonarQube]
 . [Aktualizacja oprogramowania]
-. [Wydajność]
+. https://github.com/marcinogo/robot/wiki/Jenkins-&-SonarQube-on-server:-performance[Wydajność]
 
 ////
 Reszta do usunięcia
@@ -61,23 +61,3 @@ Dlaczego *Jenkins* został zainstalowany w ten sposób, a nie jako _snap_? *Arub
 Drugim problemem była również błędna konfiguracja pliku `locale` serwera. Rozwiązane to zostało z pomocą https://linoxide.com/linux-how-to/fix-error-locale-cannot-set-lc_all-to-default-locale-no-such-file-or-directory/[instrukcji] oraz ręczną edycją pliku wraz z dodaniem wpisu `LC_ALL=en_US.UTF-8` (bez tego przy każdym restarcie serwera `locale` znowu wracało do błędnej konfiguracji).
 
 == Wydajność
-
-=== Problem
-
-Problemem były długie czasy budowania projektów w *Jenkinsie*, losowe problemy z połączeniem do *SonarQube* (zintegrowanego z projektem *Jenkinsa*) oraz pojawiający się w logach błąd `Error during SonarQube Scanner execution org.sonarsource.scanner.api.internal.ScannerException: Unable to execute SonarQube...` `Caused by: java.lang.IllegalStateException: Fail to parse entry in bootstrap index: <!DOCTYPE html>...`. Przypuszczalnie (nie mam co do tego pewności) było to spowodowane przez małą wydajność naszego serwera CI / CD (https://www.arubacloud.pl/[ArubaCloud]). Miał on następującą specyfikację:
-
-* 1 vCPU,
-* 2 GB RAM,
-* 40 GB SSD Storage,
-* 5 TB/miesiąc transferu danych.
-
-=== Rozwiązanie
-
-Zwiększyliśmy plan serwera z *Medium - 24,99 PLN + VAT / miesiąc* na *Large - 49,99 PLN + VAT / miesiąc*. Nowa specyfikacja serwera to:
-
-* 2 vCPU,
-* 4 GB RAM,
-* 80 GB SSD Storage,
-* 12 TB/miesiąc transferu danych.
-
-Jak na razie problemy opisane wcześniej nie powróciły. Należy pamiętać, że w przyszłości *ArubaCloud* nie umożliwia zmniejszenia wykupionego planu, a tylko przedłużenie aktualnego (lub zwiększenie do go następnego poziomu).
