@@ -11,6 +11,24 @@ WARNING: Poniższy opis jest rozwiązaniem *naszych* problemów. Możliwe jest, 
 * *https://www.sonarqube.org/[SonarQube]* zainstalowany na serwerze i działający na porcie `9000`,
 * baza danych *https://elements.heroku.com/addons/heroku-postgresql[Heroku Postgres]* (_Hobby Dev_). 
 
+== Ilustracja poglądowa
+////
+wymagana lepsza nazwa dla sekcji
+////
+
+== Problemy
+. [Certyfikacja SSL / TSL serwera]
+. https://github.com/marcinogo/robot/wiki/SonarQube-context[Kontekst SonarQube]
+. [Proxy]
+. [Baza danych dla SonarQube]
+. [Ustawienia Jenkinsa i SonarQube]
+. [Aktualizacja oprogramowania]
+. [Wydajność]
+
+////
+Reszta do usunięcia
+////
+
 == Certyfikacja SSL / TSL serwera
 
 === Problem
