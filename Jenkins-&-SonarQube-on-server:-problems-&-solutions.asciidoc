@@ -19,7 +19,7 @@ wymagana lepsza nazwa dla sekcji
 == Problemy
 . https://github.com/marcinogo/robot/wiki/Jenkins-&-SonarQube-on-server:-SSL-(TSL)-certification-for-a-server[Certyfikacja SSL / TSL serwera]
 . https://github.com/marcinogo/robot/wiki/Jenkins-&-SonarQube-on-server:-SonarQube-context[Kontekst SonarQube]
-. [Proxy]
+. https://github.com/marcinogo/robot/wiki/Jenkins-&-SonarQube-on-server:-Proxy[Proxy]
 . [Baza danych dla SonarQube]
 . [Ustawienia Jenkinsa i SonarQube]
 . [Aktualizacja oprogramowania]
@@ -34,16 +34,6 @@ Reszta do usunięcia
 == Kontekst SonarQube
 
 == Proxy
-
-=== Problem
-
-Po rozwiązaniu poprzednich problemów pojawił się kolejny. Mimo tego, że https://jenkins-nasz-pan.pl było certyfikowane, nie można było tego samego powiedzieć o http://jenkins-nasz-pan.pl/sonar. Zasób, pod którym znajdował się *SonarQube* nie posiadał certyfikatu SSL i próba użycia protokołu `HTTPS` by się z nim połączyć, kończyła się kodem odpowiedzi `503 Service Unavailable`.
-
-=== Rozwiązanie
-
-Rozwiązaniem problemu była odpowiednia konfiguracja https://www.digitalocean.com/community/questions/how-to-enable-ssl-for-both-jenkins-and-sonarqube-running-on-the-same-server[`proxy`] w pliku konfiguracyjnym *Apache2* `/etc/apache2/mods-enabled/proxy.conf`. Została ona wzbogacona o informacje o właścicielu serwera (`ServerAdmin`), jak pokazano to w https://docs.sonarqube.org/latest/setup/operate-server/[dokumentacji (sekcja _Using an Apache Proxy_)] do *SonarQube*. Dodatkowo w pliku `000-default.conf` zdefiniowane zostało stałe przekierowanie z portu https://serverfault.com/questions/769724/redirect-one-vhost-to-another-vhost-with-ssl-in-apache[`80`] (tylko deklaracja dla `<VirtualHost *:80>`. Deklaracja ta zostałą zasadniczo wykonana już na etapie xref:anchor-1[łączenia naszego serwera z domeną]. W pliku `default-ssl.conf` wzbogaciłem definicję `<VirtualHost *:443>` o odpowiadająca konfigurację ze wspomnianego wcześniej `proxy.conf`.
-
-Możliwe, że edycja tych dwóch plików nie jest potrzeba w przypadku konfiguracji za pomocą pliku `proxy.conf` i można ją pominąć.
 
 == Baza danych dla SonarQube
 
