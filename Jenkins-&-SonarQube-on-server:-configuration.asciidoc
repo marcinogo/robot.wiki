@@ -29,4 +29,6 @@ Kolejnym problem, który napotkaliśmy, było odpowiednie ustawienie *Jenkinsa* 
 
 * https://github.com/marcinogo/robot/issues/9#issuecomment-514153653[Isssue #9 punkt _5_ i dalsze],
 * https://github.com/marcinogo/robot/issues/12[Isssue #12],
-* https://linuxhandbook.com/ci-with-gitlab-jenkins-and-sonarqube/,
+* https://linuxhandbook.com/ci-with-gitlab-jenkins-and-sonarqube/.
+
+== https://github.com/marcinogo/robot/wiki/Jenkins-&-SonarQube-on-server:-problems-&-solutions[Strona główna enkins & SonarQube on server]
