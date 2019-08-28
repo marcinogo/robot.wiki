@@ -16,9 +16,7 @@ WARNING: Poniższy opis jest rozwiązaniem *naszych* problemów. Możliwe jest, 
 * https://github.com/marcinogo/robot/wiki/CI-&-CD-&-CD[Wpis na wiki projektu],
 * https://dzone.com/articles/building-a-continuous-delivery-pipeline-using-jenk[Artykuł o _CD_ z wykorzystaniem *Jenkinsa*].
 
-////
-Miejsce na ilustrację poglądową z PDFu Tomka
-////
+image:https://github.com/marcinogo/robot/blob/master/wiki_images/wiki_ci_cd.png[Ekosystem naszej aplikacji]
 
 == Problemy
 
