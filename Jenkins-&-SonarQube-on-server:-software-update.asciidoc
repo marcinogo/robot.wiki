@@ -28,4 +28,4 @@ Na tym etapie wszystko już działało (miejscami z małą wydajnością, ale je
 
 [[anchor-5]]Drugim problemem była również błędna konfiguracja pliku `locale` serwera. Rozwiązane to zostało z pomocą https://linoxide.com/linux-how-to/fix-error-locale-cannot-set-lc_all-to-default-locale-no-such-file-or-directory/[instrukcji] oraz ręczną edycją pliku wraz z dodaniem wpisu `LC_ALL=en_US.UTF-8` (bez tego przy każdym restarcie serwera `locale` znowu wracało do błędnej konfiguracji).
 
-== https://github.com/marcinogo/robot/wiki/Jenkins-&-SonarQube-on-server:-problems-&-solutions[Strona główna enkins & SonarQube on server]
+== https://github.com/marcinogo/robot/wiki/Jenkins-&-SonarQube-on-server:-problems-&-solutions[Jenkins & SonarQube on server: all problems]
