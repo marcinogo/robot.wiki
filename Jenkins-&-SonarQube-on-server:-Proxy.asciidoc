@@ -16,3 +16,5 @@ Mimo tego, że https://jenkins-nasz-pan.pl było certyfikowane, nie można było
 [[anchor-1]]Konfiguracja pliku `000-default.conf` zostałą zasadniczo wykonana już na etapie https://github.com/marcinogo/robot/wiki/Jenkins-&-SonarQube-on-server:-SSL-(TSL)-certification-for-a-server#anchor-3[łączenia naszego serwera z domeną]. W pliku `default-ssl.conf` deklaracja `<VirtualHost *:443>` duplikuje wpis z `proxy.conf`.
 
 Możliwe, że edycja `000-default.conf` oraz `default-ssl.conf` nie jest potrzeba, ponieważ duplikują konfiguracje z `proxy.conf`.
+
+== https://github.com/marcinogo/robot/wiki/Jenkins-&-SonarQube-on-server:-problems-&-solutions[Strona główna enkins & SonarQube on server]
