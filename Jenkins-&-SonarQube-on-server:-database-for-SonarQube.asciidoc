@@ -18,3 +18,5 @@ Prawdopodobną przyczyną problemy było zablokowanie połączenia między bazą
 Dlaczego zmiana serwera bazy danych, a nie edycja plików konfiguracyjnych na *Heroku*? Niestety nie mieliśmy do nich dostępu i nie znaleźliśmy sposobu na ich edycję.
 
 [[anchor-1]]W pliku `sonar.properties` zmienioniłem dane logowania oraz url bazy danych odpowiednio w: `sonar.jdbc.username=`, `sonar.jdbc.password=` oraz `sonar.jdbc.url=`.
+
+== https://github.com/marcinogo/robot/wiki/Jenkins-&-SonarQube-on-server:-problems-&-solutions[Strona główna enkins & SonarQube on server]
