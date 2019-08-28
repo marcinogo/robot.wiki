@@ -19,4 +19,4 @@ Dlaczego zmiana serwera bazy danych, a nie edycja plików konfiguracyjnych na *H
 
 [[anchor-1]]W pliku `sonar.properties` zmienioniłem dane logowania oraz url bazy danych odpowiednio w: `sonar.jdbc.username=`, `sonar.jdbc.password=` oraz `sonar.jdbc.url=`.
 
-== https://github.com/marcinogo/robot/wiki/Jenkins-&-SonarQube-on-server:-problems-&-solutions[Strona główna enkins & SonarQube on server]
+== https://github.com/marcinogo/robot/wiki/Jenkins-&-SonarQube-on-server:-problems-&-solutions[Jenkins & SonarQube on server: all problems]
