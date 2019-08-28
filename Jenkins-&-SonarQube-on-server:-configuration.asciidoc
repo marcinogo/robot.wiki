@@ -10,22 +10,22 @@ Kolejnym problem, który napotkaliśmy, było odpowiednie ustawienie *Jenkinsa* 
 .. https://tanmaysarkar.com/email-configuration-with-jenkins/[Konfiguracja wysyłania emalii przez *Jenkinsa*] oraz https://support.google.com/a/answer/6260879?hl=en[konfiguracja skrzynki *Gmail* dla mniej bezpiecznych aplikacji],
 .. https://dzone.com/articles/how-to-integrate-your-github-repository-to-your-je[Uruchamianie projektu *Jenkinsa* przez migawkę],
 .. https://medium.com/@amitvermaa93/jenkins-sonarqube-integration-129f5c49c4ca[Utworzenie projektu w *Jenkinsie* uruchamiającego analizę *SonarQube*],
-.. Wskazanie lokalizacji pliku konfiguracyjnego *SonarQube* (`sonra-jenkins.properties`) w projekcie wykorzystującym *SonarQube*,
+.. Wskazanie lokalizacji pliku konfiguracyjnego *SonarQube* (`sonar-jenkins.properties`) w projekcie wykorzystującym *SonarQube*,
 .. https://medium.com/@tarunprakash/quality-gates-a-must-have-thing-for-the-code-analysis-process-75b33d6b49dc[Uwzględnienie _bramki jakościowej_ *SonarQube* przy wyniku powodzenia budowania projektu *Jenkinsa*],
 .. https://dzone.com/articles/building-a-continuous-delivery-pipeline-using-jenk[Spakowanie projektu do archiwum _war_ i rozmieszczenie go na serwerze produkcyjnym (_CD_)],
 .. https://wiki.jenkins.io/display/JENKINS/Matrix-based+security[Konfiguracja macierzy uprawnień], https://plugins.jenkins.io/authorize-project[wtyczka podpisująca kto uruchomił budwanie] oraz utworzenie kont użytkowników.
-.. Dodatkowa konfiguracja Jenkinsa przez plik `/etc/default/jenkins`.
+.. <<anchor-1, Dodatkowa konfiguracja>> Jenkinsa przez plik `/etc/default/jenkins`.
 
 . SonarQube
 .. https://docs.sonarqube.org/latest/project-administration/project-existence/[Utworzenie projektu],
 .. https://docs.sonarqube.org/latest/user-guide/quality-gates/[Konfiguracja bramki jakościowej]
 .. https://docs.sonarqube.org/latest/analysis/scan/sonarscanner/[Konfiguracja *SonarScanner*].
 
-Plik konfiguracyjny *Jenkinsa* (`/etc/default/jenkins`) został wzbogacony o wpis `HTTP_HOST=80.211.241.126` oraz zmianę `JENKINS_ARGS="--webroot=/var/cache/$NAME/war --httpPort=$HTTP_PORT` na `JENKINS_ARGS="--webroot=/var/cache/$NAME/war --httpPort=$HTTP_PORT --httpListenAddress=$HTTP_HOST"`.
+[[anchor-1]]Plik konfiguracyjny *Jenkinsa* (`/etc/default/jenkins`) został wzbogacony o wpis `HTTP_HOST=80.211.241.126` oraz zmianę `JENKINS_ARGS="--webroot=/var/cache/$NAME/war --httpPort=$HTTP_PORT` na `JENKINS_ARGS="--webroot=/var/cache/$NAME/war --httpPort=$HTTP_PORT --httpListenAddress=$HTTP_HOST"`.
 
 *SonarQube* może być rozbudowany o dodatkowe narzędzia analitycznie poprzez wtyczki. Jak na razie nie korzystaliśmy z tej możliwości.
 
-Dodatkowe opisy i wyjaśnienia znajdują się w:
+== Dodatkowe informacje:
 
 * https://github.com/marcinogo/robot/issues/9#issuecomment-514153653[Isssue #9 punkt _5_ i dalsze],
 * https://github.com/marcinogo/robot/issues/12[Isssue #12],
