@@ -10,7 +10,7 @@ Kolejnym problem, który napotkaliśmy, było odpowiednie ustawienie *Jenkinsa* 
 .. https://tanmaysarkar.com/email-configuration-with-jenkins/[Konfiguracja wysyłania emalii przez *Jenkinsa*] oraz https://support.google.com/a/answer/6260879?hl=en[konfiguracja skrzynki *Gmail* dla mniej bezpiecznych aplikacji],
 .. https://dzone.com/articles/how-to-integrate-your-github-repository-to-your-je[Uruchamianie projektu *Jenkinsa* przez migawkę],
 .. https://medium.com/@amitvermaa93/jenkins-sonarqube-integration-129f5c49c4ca[Utworzenie projektu w *Jenkinsie* uruchamiającego analizę *SonarQube*],
-.. Wskazanie lokalizacji pliku konfiguracyjnego *SonarQube* (`sonar-jenkins.properties`) w projekcie wykorzystującym *SonarQube*,
+.. Wskazanie lokalizacji pliku (`sonar-jenkins.properties`) w projekcie wykorzystującym *SonarQube* w konfiguracji _SonarQube Scanner_,
 .. https://medium.com/@tarunprakash/quality-gates-a-must-have-thing-for-the-code-analysis-process-75b33d6b49dc[Uwzględnienie _bramki jakościowej_ *SonarQube* przy wyniku powodzenia budowania projektu *Jenkinsa*],
 .. https://dzone.com/articles/building-a-continuous-delivery-pipeline-using-jenk[Spakowanie projektu do archiwum _war_ i rozmieszczenie go na serwerze produkcyjnym (_CD_)],
 .. https://wiki.jenkins.io/display/JENKINS/Matrix-based+security[Konfiguracja macierzy uprawnień], https://plugins.jenkins.io/authorize-project[wtyczka podpisująca kto uruchomił budwanie] oraz utworzenie kont użytkowników.
@@ -19,7 +19,7 @@ Kolejnym problem, który napotkaliśmy, było odpowiednie ustawienie *Jenkinsa* 
 . SonarQube
 .. https://docs.sonarqube.org/latest/project-administration/project-existence/[Utworzenie projektu],
 .. https://docs.sonarqube.org/latest/user-guide/quality-gates/[Konfiguracja bramki jakościowej]
-.. https://docs.sonarqube.org/latest/analysis/scan/sonarscanner/[Konfiguracja *SonarScanner*].
+.. https://docs.sonarqube.org/latest/analysis/scan/sonarscanner/[Konfiguracja *SonarScanner*] z wykorzystaniem https://docs.sonarqube.org/latest/analysis/analysis-parameters/[listy parametrów konfiguracyjnych *SonarScanner*]
 
 [[anchor-1]]Plik konfiguracyjny *Jenkinsa* (`/etc/default/jenkins`) został wzbogacony o wpis `HTTP_HOST=80.211.241.126` oraz zmianę `JENKINS_ARGS="--webroot=/var/cache/$NAME/war --httpPort=$HTTP_PORT` na `JENKINS_ARGS="--webroot=/var/cache/$NAME/war --httpPort=$HTTP_PORT --httpListenAddress=$HTTP_HOST"`.
 
@@ -29,8 +29,5 @@ Kolejnym problem, który napotkaliśmy, było odpowiednie ustawienie *Jenkinsa* 
 
 * https://github.com/marcinogo/robot/issues/9#issuecomment-514153653[Isssue #9 punkt _5_ i dalsze],
 * https://github.com/marcinogo/robot/issues/12[Isssue #12],
-* https://linuxhandbook.com/ci-with-gitlab-jenkins-and-sonarqube/.
-* https://dzone.com/articles/building-a-continuous-delivery-pipeline-using-jenk[konfiguracja wtyczki _	
-Sonar Quality Gates_ do *Jenkinsa*]
-* http://palashray.com/comprehensive-guide-for-sonarqube-with-quality-gate-for-jenkins/[artykułu o konfiguracji *SonarScanner*]
-* https://docs.sonarqube.org/latest/analysis/analysis-parameters/[listy parametrów konfiguracyjnych *SonarScanner*]
+* https://linuxhandbook.com/ci-with-gitlab-jenkins-and-sonarqube/,
+* https://dzone.com/articles/building-a-continuous-delivery-pipeline-using-jenk[Artykuł o _CI_ w *Jenkinsie*].
