@@ -1,0 +1,1 @@
+== https://github.com/marcinogo/robot/wiki/Jenkins-&-SonarQube-on-server:-problems-&-solutions[Jenkins & SonarQube on server]
