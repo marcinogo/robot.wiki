@@ -24,4 +24,4 @@ Po zmianie planu, nowa specyfikacja serwera to:
 
 Jak na razie problemy opisane wcześniej nie powróciły. Należy pamiętać, że w przyszłości *ArubaCloud* nie umożliwia zmniejszenia wykupionego planu, a tylko przedłużenie aktualnego (lub zwiększenie do go następnego poziomu).
 
-== https://github.com/marcinogo/robot/wiki/Jenkins-&-SonarQube-on-server:-problems-&-solutions[Strona główna enkins & SonarQube on server]
+== https://github.com/marcinogo/robot/wiki/Jenkins-&-SonarQube-on-server:-problems-&-solutions[Strona główna Jenkins & SonarQube on server]
