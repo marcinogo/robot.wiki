@@ -17,4 +17,4 @@ Wymagane to było dlatego, że jak już wspomniałem, na głównej stronie domen
 
 Porty zostały otwarte, by dopuścić ruch z zewnątrz, spoza sieci lokalnej. Warto zaznaczyć, że otwiera to serwer na ataki. 
 
-== https://github.com/marcinogo/robot/wiki/Jenkins-&-SonarQube-on-server:-problems-&-solutions[Strona główna enkins & SonarQube on server]
+== https://github.com/marcinogo/robot/wiki/Jenkins-&-SonarQube-on-server:-problems-&-solutions[Jenkins & SonarQube on server: all problems]
