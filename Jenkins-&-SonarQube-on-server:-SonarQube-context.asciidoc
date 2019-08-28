@@ -16,3 +16,5 @@ Sednem problemu była niewłaściwa konfiguracja w pliku `/opt/sonarqube/conf/so
 Wymagane to było dlatego, że jak już wspomniałem, na głównej stronie domeny http://jenkins-nasz-pan.pl znajdował się już Jenkins i brak nadania kontekstu dla Sonara powodował konflikty. 
 
 Porty zostały otwarte, by dopuścić ruch z zewnątrz, spoza sieci lokalnej. Warto zaznaczyć, że otwiera to serwer na ataki. 
+
+== https://github.com/marcinogo/robot/wiki/Jenkins-&-SonarQube-on-server:-problems-&-solutions[Strona główna enkins & SonarQube on server]
