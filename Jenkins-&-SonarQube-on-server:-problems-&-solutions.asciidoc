@@ -20,6 +20,7 @@ Miejsce na ilustrację poglądową z PDFu Tomka
 ////
 
 == Problemy
+
 . https://github.com/marcinogo/robot/wiki/Jenkins-&-SonarQube-on-server:-SSL-(TSL)-certification-for-a-server[Certyfikacja SSL / TSL serwera]
 . https://github.com/marcinogo/robot/wiki/Jenkins-&-SonarQube-on-server:-SonarQube-context[Kontekst SonarQube]
 . https://github.com/marcinogo/robot/wiki/Jenkins-&-SonarQube-on-server:-Proxy[Proxy]
