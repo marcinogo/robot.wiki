@@ -32,4 +32,4 @@ Mianowicie czym są:
 
 * *Key: RSA 2048 bits (e 65537)* - jaka jest https://en.wikipedia.org/wiki/Key_size[długość klucza] RSA oraz https://en.wikipedia.org/wiki/Endianness[kolejność bajtów].
 
-== https://github.com/marcinogo/robot/wiki/Jenkins-&-SonarQube-on-server:-problems-&-solutions[Strona główna enkins & SonarQube on server]
+== https://github.com/marcinogo/robot/wiki/Jenkins-&-SonarQube-on-server:-problems-&-solutions[Jenkins & SonarQube on server: all problems]
