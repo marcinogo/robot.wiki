@@ -13,7 +13,8 @@ WARNING: Poniższy opis jest rozwiązaniem *naszych* problemów. Możliwe jest, 
 
 == O co chodzi w tym Całym CI / CD?
 
-* https://dzone.com/articles/building-a-continuous-delivery-pipeline-using-jenk[Artykuł o _CD_ z wykorzystaniem rurociągu *Jenkinsa*].
+* https://github.com/marcinogo/robot/wiki/CI-&-CD-&-CD[Wpis na wiki projektu],
+* https://dzone.com/articles/building-a-continuous-delivery-pipeline-using-jenk[Artykuł o _CD_ z wykorzystaniem *Jenkinsa*].
 
 ////
 Miejsce na ilustrację poglądową z PDFu Tomka
