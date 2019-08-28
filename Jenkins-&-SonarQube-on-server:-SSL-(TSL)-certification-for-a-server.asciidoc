@@ -31,3 +31,5 @@ Mianowicie czym są:
 * *Signature algorithm: SHA256withRSA* - jak zabezpieczony jest nasz certyfikat SSL / TSL: poprzez asymetryczną parę kluczy https://en.wikipedia.org/wiki/RSA_(cryptosystem)[RSA] kodowanych za pomocą algorytmu https://en.wikipedia.org/wiki/SHA-2[SHA256],
 
 * *Key: RSA 2048 bits (e 65537)* - jaka jest https://en.wikipedia.org/wiki/Key_size[długość klucza] RSA oraz https://en.wikipedia.org/wiki/Endianness[kolejność bajtów].
+
+== https://github.com/marcinogo/robot/wiki/Jenkins-&-SonarQube-on-server:-problems-&-solutions[Strona główna enkins & SonarQube on server]
