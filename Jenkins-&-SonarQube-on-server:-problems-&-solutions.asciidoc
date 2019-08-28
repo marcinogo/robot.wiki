@@ -11,9 +11,12 @@ WARNING: Poniższy opis jest rozwiązaniem *naszych* problemów. Możliwe jest, 
 * *https://www.sonarqube.org/[SonarQube]* zainstalowany na serwerze i działający na porcie `9000`,
 * baza danych *https://elements.heroku.com/addons/heroku-postgresql[Heroku Postgres]* (_Hobby Dev_). 
 
-== Ilustracja poglądowa
+== O co chodzi w tym Całym CI / CD?
+
+* https://dzone.com/articles/building-a-continuous-delivery-pipeline-using-jenk[Artykuł o _CI_ w *Jenkinsie*].
+
 ////
-wymagana lepsza nazwa dla sekcji
+Miejsce na ilustrację poglądową z PDFu Tomka
 ////
 
 == Problemy
