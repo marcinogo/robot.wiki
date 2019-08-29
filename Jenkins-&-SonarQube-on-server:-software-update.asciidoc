@@ -17,7 +17,7 @@ Na tym etapie wszystko już działało (miejscami z małą wydajnością, ale je
 . <<anchor-4, Usunięcie>> *JDK 11.0.3* z dystrybycji *Oracle* i instalacja *OpenJDK 11.0.4*,
 . <<anchor-5, Naprawa konfiguracji>> w pliku `locale`.
 
-[[anchor-1]]W przypadku aktualizacji *Jenkinsa* obyło się bez komplikacji. Wymagane było tylko podążenie za https://www.thegeekstuff.com/2016/06/upgrade-jenkins-and-plugins/[instrukcją dla instalacji z archiwum `war`] (przy oczywistej zmianie wersji na wymaganą przez nas w komendzie `wget` (`wget http://updates.jenkins-ci.org/download/war/2.176.2/jenkins.war`).
+[[anchor-1]]W przypadku aktualizacji *Jenkinsa* obyło się bez komplikacji. Wymagane było tylko podążenie za https://www.thegeekstuff.com/2016/06/upgrade-jenkins-and-plugins/[instrukcją dla instalacji z archiwum `war`] (przy oczywistej zmianie wersji na wymaganą przez nas w komendzie `wget` (`wget http://updates.jenkins-ci.org/download/war/2.176.2/jenkins.war`)).
 
 [[anchor-2]]Pomiędzy kolejnymi wersjami *SonarQube* wzrosły minimalne wymagania . Przy próbie uruchomienia *SonarQube* w logach (`sonar.log`) pojawiły się następujące wpis: `ERROR: bootstrap checks failed [1]max file descriptors [4096] for elasticsearch process is too low, increase to at least [65536]
 [2]max virtual memory areas vm.max_map_count [65530] is too low, increase to at least [262144]`, a sam serwis był w stanie ciągłego restartu.
