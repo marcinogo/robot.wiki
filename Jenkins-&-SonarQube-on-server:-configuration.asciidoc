@@ -2,7 +2,7 @@
 
 == Problem
 
-Kolejnym problemem, który napotkaliśmy było odpowiednie ustawienie *Jenkinsa* (autoryzacje, utworzenie projektów, uruchamiana przez https://help.github.com/en/articles/adding-a-file-to-a-repository-using-the-command-line[migawkę na *GitHub*]) oraz *SonarQube* (projekt, autoryzacja, bramka jakościowa).
+Kolejnym problemem, który napotkaliśmy było odpowiednie ustawienie *Jenkinsa* (autoryzacje, utworzenie projektów, uruchamianie przez https://help.github.com/en/articles/adding-a-file-to-a-repository-using-the-command-line[migawkę na *GitHub*]) oraz *SonarQube* (projekt, autoryzacja, bramka jakościowa).
 
 == Rozwiązanie
 
