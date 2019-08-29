@@ -6,7 +6,7 @@ Na tym etapie wszystko już działało (miejscami z małą wydajnością, ale je
 
 *Jenkins* w używanej przez nas wersji (_2.176.1_) miał lukę bezpieczeństwa i alarmował o wymaganej aktualizacji do wersji _2.176.2_. 
 
-*SonarQube* był zainstalowany w starej wersji LTS (_6.7.7_),a nie najnowszej (_7.9.1 LTS_). Należało to zmienić.
+*SonarQube* był zainstalowany w starej wersji LTS (_6.7.7_), a nie najnowszej (_7.9.1 LTS_). Należało to zmienić.
 
 == Rozwiązanie
 
