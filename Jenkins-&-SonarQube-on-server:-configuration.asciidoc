@@ -18,8 +18,8 @@ Kolejnym problemem, który napotkaliśmy było odpowiednie ustawienie *Jenkinsa*
 
 . SonarQube
 .. https://docs.sonarqube.org/latest/project-administration/project-existence/[Utworzenie projektu],
-.. https://docs.sonarqube.org/latest/user-guide/quality-gates/[Konfiguracja bramki jakościowej]
-.. https://docs.sonarqube.org/latest/analysis/scan/sonarscanner/[Konfiguracja *SonarScanner*] z wykorzystaniem https://docs.sonarqube.org/latest/analysis/analysis-parameters/[listy parametrów konfiguracyjnych *SonarScanner*]
+.. https://docs.sonarqube.org/latest/user-guide/quality-gates/[Konfiguracja bramki jakościowej],
+.. https://docs.sonarqube.org/latest/analysis/scan/sonarscanner/[Konfiguracja *SonarScanner*] z wykorzystaniem https://docs.sonarqube.org/latest/analysis/analysis-parameters/[listy parametrów konfiguracyjnych *SonarScanner*].
 
 [[anchor-1]]Plik konfiguracyjny *Jenkinsa* (`/etc/default/jenkins`) został wzbogacony o wpis `HTTP_HOST=80.211.241.126` oraz zmianę `JENKINS_ARGS="--webroot=/var/cache/$NAME/war --httpPort=$HTTP_PORT` na `JENKINS_ARGS="--webroot=/var/cache/$NAME/war --httpPort=$HTTP_PORT --httpListenAddress=$HTTP_HOST"`.
 
