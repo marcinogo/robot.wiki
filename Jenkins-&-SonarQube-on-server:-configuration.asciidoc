@@ -13,7 +13,7 @@ Kolejnym problemem, który napotkaliśmy było odpowiednie ustawienie *Jenkinsa*
 .. Wskazanie lokalizacji pliku (`sonar-jenkins.properties`) w projekcie wykorzystującym *SonarQube* w konfiguracji _SonarQube Scanner_,
 .. https://medium.com/@tarunprakash/quality-gates-a-must-have-thing-for-the-code-analysis-process-75b33d6b49dc[Uwzględnienie _bramki jakościowej_ *SonarQube* przy wyniku powodzenia budowania projektu *Jenkinsa*],
 .. https://dzone.com/articles/building-a-continuous-delivery-pipeline-using-jenk[Spakowanie projektu do archiwum _war_ i rozmieszczenie go na serwerze produkcyjnym (_CD_)],
-.. https://wiki.jenkins.io/display/JENKINS/Matrix-based+security[Konfiguracja macierzy uprawnień], https://plugins.jenkins.io/authorize-project[wtyczka podpisująca kto uruchomił budwanie] oraz utworzenie kont użytkowników.
+.. https://wiki.jenkins.io/display/JENKINS/Matrix-based+security[Konfiguracja macierzy uprawnień], https://plugins.jenkins.io/authorize-project[wtyczka podpisująca kto uruchomił budowanie] oraz utworzenie kont użytkowników.
 .. <<anchor-1, Dodatkowa konfiguracja>> Jenkinsa przez plik `/etc/default/jenkins`.
 
 . SonarQube
