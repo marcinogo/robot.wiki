@@ -11,7 +11,7 @@ Na tym etapie wszystko już działało (miejscami z małą wydajnością, ale je
 == Rozwiązanie
 
 . <<anchor-1, Aktualizacja Jenkinsa>> przez podmienienie archiwum `jenkins.war` na nowsze,
-. Instalacja nowszej wersji *SonarQube* (https://www.howtoforge.com/tutorial/how-to-install-sonarqube-on-ubuntu-1804/[isekcje: _Install and Configure SonarQube_ oraz _Create Systemd Service file for SonarQube_]),
+. Instalacja nowszej wersji *SonarQube* (https://www.howtoforge.com/tutorial/how-to-install-sonarqube-on-ubuntu-1804/[sekcje: _Install and Configure SonarQube_ oraz _Create Systemd Service file for SonarQube_]),
 . <<anchor-2, Naprawa błędów>>: `ERROR: bootstrap checks failed [1]max file descriptors [4096] for elastizcsearch process is too low, increase to at least [65536]` <<anchor-3, oraz>> `[2]max virtual memory areas vm.max_map_count [65530] is too low, increase to at least [262144]`,
 . Uruchomienie zaktualizowanych *Jenkinsa* i *SonarQube*,
 . <<anchor-4, Usunięcie>> *JDK 11.0.3* w dystrybycjo *Oracle* i instalacja *OpenJDK 11.0.4*,
