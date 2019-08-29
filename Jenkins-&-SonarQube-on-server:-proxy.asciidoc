@@ -13,7 +13,7 @@ Mimo tego, że https://jenkins-nasz-pan.pl było certyfikowane, nie można było
 . Zdefiniowanie stałego przekierowania z portu https://serverfault.com/questions/769724/redirect-one-vhost-to-another-vhost-with-ssl-in-apache[`80`] w pliku `000-default.conf` ,
 . <<anchor-1, Zadekralowanie>> `<VirtualHost *:443>` w pliku `default-ssl.conf`.
 
-[[anchor-1]]Konfiguracja pliku `000-default.conf` zostałą zasadniczo wykonana już na etapie https://github.com/marcinogo/robot/wiki/Jenkins-&-SonarQube-on-server:-SSL-(TSL)-certification-for-a-server#anchor-3[łączenia naszego serwera z domeną]. W pliku `default-ssl.conf` deklaracja `<VirtualHost *:443>` duplikuje wpis z `proxy.conf`.
+[[anchor-1]]Konfiguracja pliku `000-default.conf` została zasadniczo wykonana już na etapie https://github.com/marcinogo/robot/wiki/Jenkins-&-SonarQube-on-server:-SSL-(TSL)-certification-for-a-server#anchor-3[łączenia naszego serwera z domeną]. W pliku `default-ssl.conf` deklaracja `<VirtualHost *:443>` duplikuje wpis z `proxy.conf`.
 
 Możliwe, że edycja `000-default.conf` oraz `default-ssl.conf` nie jest potrzeba, ponieważ duplikują konfiguracje z `proxy.conf`.
 
