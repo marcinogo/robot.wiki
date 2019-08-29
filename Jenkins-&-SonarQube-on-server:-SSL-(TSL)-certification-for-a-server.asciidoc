@@ -17,7 +17,7 @@ Drugi problem, który napotkaliśmy to wymóg posiadania domeny, którą można 
 . <<anchor-2, Skojarzenie domeny>> z `<numerem IP serwera>` i `<portu na serwerze>`,
 . <<anchor-3, Certyfikacja SSL>> serwera.
 
-[[anchor-1]]Zdecydowaliśmy się na hoting https://home.pl/[home.pl] ponieważ koszt za pierwszy rok wynosił tylko 1,23 PLN. Naszą domeną został http://jenkins-nasz-pan.pl. 
+[[anchor-1]]Zdecydowaliśmy się na hosting https://home.pl/[home.pl] ponieważ koszt za pierwszy rok wynosił tylko 1,23 PLN. Naszą domeną został http://jenkins-nasz-pan.pl. 
 
 [[anchor-2]]Skojarzenie domeny z `<numerem IP serwera>` i `<portu na serwerze>` wymagało konfiguracji plików *Apache2*: `/etc/apache2/ports.conf`, `/etc/apache2/sites-available/000-default.conf` oraz `/etc/apache2/sites-available/default-ssl.conf`, jak również odpowiedniej konfiguracji w panelu użytkownika usługi hostingowej. 
 
