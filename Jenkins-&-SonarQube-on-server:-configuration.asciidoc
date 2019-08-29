@@ -7,7 +7,7 @@ Kolejnym problemem, który napotkaliśmy było odpowiednie ustawienie *Jenkinsa*
 == Rozwiązanie
 
 . Konfiguracja Jenkinsa.
-.. https://tanmaysarkar.com/email-configuration-with-jenkins/[Konfiguracja wysyłania emalii przez *Jenkinsa*] oraz https://support.google.com/a/answer/6260879?hl=en[konfiguracja skrzynki *Gmail* dla mniej bezpiecznych aplikacji],
+.. https://tanmaysarkar.com/email-configuration-with-jenkins/[Konfiguracja wysyłania emaili przez *Jenkinsa*] oraz https://support.google.com/a/answer/6260879?hl=en[konfiguracja skrzynki *Gmail* dla mniej bezpiecznych aplikacji],
 .. https://dzone.com/articles/how-to-integrate-your-github-repository-to-your-je[Uruchamianie projektu *Jenkinsa* przez migawkę],
 .. https://medium.com/@amitvermaa93/jenkins-sonarqube-integration-129f5c49c4ca[Utworzenie projektu w *Jenkinsie* uruchamiającego analizę *SonarQube*],
 .. Wskazanie lokalizacji pliku (`sonar-jenkins.properties`) w projekcie wykorzystującym *SonarQube* w konfiguracji _SonarQube Scanner_,
