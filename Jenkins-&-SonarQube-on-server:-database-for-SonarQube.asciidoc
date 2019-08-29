@@ -13,7 +13,7 @@ Na tym etapie możliwe było łączenie się z *Jenkinsem* pod adresem https://j
 . Skonfigurowanie bazdy danych jako serwisu oraz uruchomienie jako serwisu za pomocą komendy `sudo systemctl start postgresql`,
 . <<anchor-1, Edycja pliku>> `sonar.properties`.
 
-Prawdopodobną przyczyną problemu było zablokowanie połączenia między bazą na *Heroku* a serwisem *SonarQube* stojącym na *https://www.arubacloud.pl/[ArubaCloud]*. Można było, by go również rozwiązać poprzez wspomnianą <<anchor-1, konfigurację>> plików *PostgreSQL*.
+Prawdopodobną przyczyną problemu było zablokowanie połączenia między bazą na *Heroku*, a serwisem *SonarQube* stojącym na *https://www.arubacloud.pl/[ArubaCloud]*. Można było, by go również rozwiązać poprzez wspomnianą <<anchor-1, konfigurację>> plików *PostgreSQL*.
 
 Dlaczego zmiana serwera bazy danych, a nie edycja plików konfiguracyjnych na *Heroku*? Niestety nie mieliśmy do nich dostępu i nie znaleźliśmy sposobu na ich edycję.
 
