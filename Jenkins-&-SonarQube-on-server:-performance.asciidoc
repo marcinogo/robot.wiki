@@ -4,7 +4,7 @@
 
 Problemem były długie czasy budowania projektów w *Jenkinsie*, losowe problemy z połączeniem do *SonarQube* (zintegrowanego z projektem *Jenkinsa*) oraz pojawiający się w logach błąd `Error during SonarQube Scanner execution org.sonarsource.scanner.api.internal.ScannerException: Unable to execute SonarQube...` `Caused by: java.lang.IllegalStateException: Fail to parse entry in bootstrap index: <!DOCTYPE html>...`. 
 
-Przypuszczalnie (nie mam co do tego pewności) było to spowodowane przez małą wydajność naszego serwera CI / CD (https://www.arubacloud.pl/[ArubaCloud]). Miał on następującą specyfikację:
+Przypuszczalnie (nie mam co do tego pewności) było to spowodowane przez małą wydajność naszego serwera CI/CD (https://www.arubacloud.pl/[ArubaCloud]). Miał on następującą specyfikację:
 
 * 1 vCPU,
 * 2 GB RAM,
